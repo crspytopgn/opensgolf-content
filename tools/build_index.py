@@ -24,6 +24,8 @@ ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,63}$")
 VERSION_RE = re.compile(r"^\d+\.\d+\.\d+$")
 # the original game's file types: a pack must not carry the original's files
 SUSPECT = (".pcx", ".flc", ".bik", ".dta", ".chr", ".glf", ".pro", ".exe", ".dll")
+# OpenSGolf's own files with those types (the original game has none of these names)
+OWN_FILES = {"pronames.dta"}
 MAX_ZIP = 256 * 1024 * 1024
 
 
@@ -74,7 +76,7 @@ def main():
         seen.add(pid)
         for root, _, names in os.walk(folder):
             for n in names:
-                if n.lower().endswith(SUSPECT):
+                if n.lower().endswith(SUSPECT) and n.lower() not in OWN_FILES:
                     problems.append(f"{where}: {n}: files of the original game's types are not allowed")
         zpath = os.path.join(DIST, f"{pid}-{version}.zip")
         deterministic_zip(folder, zpath)

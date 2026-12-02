@@ -1,0 +1,11 @@
+[pack]
+id = "real-golfer-names"
+name = "Real Golfer Names"
+version = "1.0.0"
+kind = "mod"
+api = 3
+authors = ["OpenSGolf contributors"]
+license = "CC0-1.0"
+description = "Tournament fields and touring pros get the names of real golf champions, men and women, past and present. Only the names change: the pros play as before. Needs OpenSGolf 0.9.15 or later."
+requires = []
+conflicts = []

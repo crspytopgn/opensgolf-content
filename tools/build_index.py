@@ -5,6 +5,9 @@ Every folder in packs/ with a pack.toml becomes dist/<id>-<version>.zip (zipped 
 only changes when its files do) and an entry in index.json, the list the game's "Find more..." reads
 (docs/CONTENT_INDEX.md in the OpenSGolf repository). `--check` only validates and fails on any problem (used for pull
 requests).
+
+Folders in examples/ (the starter packs for modders) and unlisted/ (packs not offered to players yet) get the same checks
+but no zip and no entry: they are not in "Find more...".
 """
 import hashlib
 import json
@@ -16,6 +19,8 @@ import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PACKS, DIST = os.path.join(ROOT, "packs"), os.path.join(ROOT, "dist")
+# checked like packs/, never listed
+CHECKED_ONLY = [os.path.join(ROOT, "examples"), os.path.join(ROOT, "unlisted")]
 # free licences only (SPDX identifiers)
 LICENCES = {"CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "GPL-2.0-or-later", "GPL-3.0-or-later", "MIT", "Apache-2.0",
             "OFL-1.1", "Unlicense", "CC-BY-3.0", "CC-BY-SA-3.0", "LGPL-2.1-or-later", "BSD-3-Clause", "MPL-2.0", "LicenseRef-EA-Permission-2026-11-26"}  # EA permission licence for the SimGolf HD pack only, not a free licence
@@ -49,11 +54,15 @@ def main():
     check_only = "--check" in sys.argv
     problems, entries, seen = [], [], set()
     os.makedirs(DIST, exist_ok=True)
-    for name in sorted(os.listdir(PACKS)):
-        folder = os.path.join(PACKS, name)
+    folders = [(PACKS, n, True) for n in sorted(os.listdir(PACKS))]
+    for d in CHECKED_ONLY:
+        if os.path.isdir(d):
+            folders += [(d, n, False) for n in sorted(os.listdir(d))]
+    for parent, name, listed in folders:
+        folder = os.path.join(parent, name)
         if not os.path.isdir(folder):
             continue
-        where = f"packs/{name}"
+        where = f"{os.path.basename(parent)}/{name}"
         try:
             with open(os.path.join(folder, "pack.toml"), "rb") as fh:
                 pack = tomllib.load(fh)["pack"]
@@ -78,6 +87,8 @@ def main():
             for n in names:
                 if n.lower().endswith(SUSPECT) and n.lower() not in OWN_FILES:
                     problems.append(f"{where}: {n}: files of the original game's types are not allowed")
+        if not listed:
+            continue
         zpath = os.path.join(DIST, f"{pid}-{version}.zip")
         deterministic_zip(folder, zpath)
         data = open(zpath, "rb").read()

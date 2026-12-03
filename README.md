@@ -12,20 +12,21 @@ on in the Content packs list, then restart the game. That's all.
 ## Make your own mod: it's easy
 
 A mod is a folder with a `pack.toml` (its name and version) and one or more small text files. No programming needed
-for most mods. Start by copying one of the examples below, change a number, and try it.
+for most mods. Start by copying one of the examples below (they live in `examples/` and are not in the game's
+**Find more…** list), change a number, and try it.
 
 | Example | What it shows | Files |
 |---------|---------------|-------|
-| [Rich Start](packs/example-rich-start) | the simplest mod: start with $300,000 | `data/economy.toml` (one line) |
-| [Cheap Fairways](packs/example-cheap-fairways) | change what course tiles cost | `data/terrain.toml` |
-| [Bargain Buildings](packs/example-bargain-buildings) | change building prices and names | `data/buildings.toml`, `data/amenities.toml` |
-| [Staff Pay Rise](packs/example-staff-wages) | change employees' wages | `data/staff.toml` |
-| [New Rank Names](packs/example-rank-names) | change any text in the game | `lang/en.txt` |
-| [Local Sponsor](packs/example-script-sponsor) | a 10-line script: money every month | `scripts/sponsor.rhai` |
-| [Hole-in-One Bonus](packs/example-script-bonus) | a script that reacts to golfers | `scripts/bonus.rhai` |
-| [Hawaii Resort](packs/example-scenario-hawaii) | a scenario with goals | `scenario.toml` |
-| [Desert Challenge](packs/example-scenario-desert-challenge) | a harder scenario | `scenario.toml` |
-| [Neighbourhood](packs/example-neighbourhood) | new buildings, a tool, a panel and a map view with a script (OpenSGolf 0.9.4 or later) | `data/objects.toml`, `scripts/neighbourhood.rhai` |
+| [Rich Start](examples/example-rich-start) | the simplest mod: start with $300,000 | `data/economy.toml` (one line) |
+| [Cheap Fairways](examples/example-cheap-fairways) | change what course tiles cost | `data/terrain.toml` |
+| [Bargain Buildings](examples/example-bargain-buildings) | change building prices and names | `data/buildings.toml`, `data/amenities.toml` |
+| [Staff Pay Rise](examples/example-staff-wages) | change employees' wages | `data/staff.toml` |
+| [New Rank Names](examples/example-rank-names) | change any text in the game | `lang/en.txt` |
+| [Local Sponsor](examples/example-script-sponsor) | a 10-line script: money every month | `scripts/sponsor.rhai` |
+| [Hole-in-One Bonus](examples/example-script-bonus) | a script that reacts to golfers | `scripts/bonus.rhai` |
+| [Hawaii Resort](examples/example-scenario-hawaii) | a scenario with goals | `scenario.toml` |
+| [Desert Challenge](examples/example-scenario-desert-challenge) | a harder scenario | `scenario.toml` |
+| [Neighbourhood](examples/example-neighbourhood) | new buildings, a tool, a panel and a map view with a script (OpenSGolf 0.9.4 or later) | `data/objects.toml`, `scripts/neighbourhood.rhai` |
 
 To try your mod, put its folder in your `packs` folder (next to the program, or `packs` in your save folder; in the
 browser version use "Add a content pack" on the start page), switch it on in **Content packs** and restart.
@@ -56,7 +57,8 @@ Rules:
 ## How it works
 
 `index.json` is the list the game reads, and `dist/` holds each pack as a `.zip`. Both are made by
-`tools/build_index.py` from the folders in `packs/` (a GitHub Action runs it on every merge), so never edit them by hand.
+`tools/build_index.py` from the folders in `packs/` (folders in `examples/` and `unlisted/` are checked the same way but
+not listed) (a GitHub Action runs it on every merge), so never edit them by hand.
 The format is described in the game's
 [docs/CONTENT_INDEX.md](https://github.com/crspytopgn/opensgolf/blob/main/docs/CONTENT_INDEX.md).
 

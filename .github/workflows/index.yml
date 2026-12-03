@@ -7,7 +7,7 @@ on:
   pull_request:
   push:
     branches: [main]
-    paths: ["packs/**", "tools/**", ".github/workflows/index.yml"]
+    paths: ["packs/**", "examples/**", "unlisted/**", "tools/**", ".github/workflows/index.yml"]
   workflow_dispatch:
 
 permissions:

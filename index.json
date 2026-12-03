@@ -2,156 +2,36 @@
   "format": 1,
   "packs": [
     {
-      "id": "example-bargain-buildings",
-      "name": "Bargain Buildings (example)",
+      "id": "real-golfer-names",
+      "name": "Real Golfer Names",
       "version": "1.0.0",
       "kind": "mod",
       "licence": "CC0-1.0",
       "authors": [
         "OpenSGolf contributors"
       ],
-      "description": "The big buildings cost half price, and the Snack Bar gets a new name. An example of changing buildings.",
-      "url": "dist/example-bargain-buildings-1.0.0.zip",
-      "sha256": "1a561bd886be68d323fc8ee915f2ed7c47bd3e454378f509479ee89c2eaf845b",
-      "size": 1697,
+      "description": "Tournament fields and touring pros get the names of real golf champions, men and women, past and present. Only the names change: the pros play as before. Needs OpenSGolf 0.9.15 or later.",
+      "url": "dist/real-golfer-names-1.0.0.zip",
+      "sha256": "5c8be307d56a2ca8bea52f62f2163d1f80f7563cd6ffb1ad522f35e7dc14fc5b",
+      "size": 2548,
       "requires": []
     },
     {
-      "id": "example-cheap-fairways",
-      "name": "Cheap Fairways (example)",
-      "version": "1.0.0",
+      "id": "simgolf-hd-ea-2x",
+      "name": "SimGolf HD 2x (EA art)",
+      "version": "0.1.0",
       "kind": "mod",
-      "licence": "CC0-1.0",
+      "licence": "LicenseRef-EA-Permission-2026-11-26",
       "authors": [
-        "OpenSGolf contributors"
+        "Michael Carruthers"
       ],
-      "description": "Fairways cost 100 a tile instead of 300, firm fairways 200. An example of a data mod.",
-      "url": "dist/example-cheap-fairways-1.0.0.zip",
-      "sha256": "654e6eaeacbd41c76533bcd90197442213aaf536455140609a86032dbeaabaa8",
-      "size": 1531,
+      "description": "The original SimGolf art, AI upscaled 2x so the game looks sharper. Made from EA art under the EA permission dated 2026-11-26, see PERMISSION.md.",
+      "url": "dist/simgolf-hd-ea-2x-0.1.0.zip",
+      "sha256": "b76136a65b3d28f5a7f4345b32320ff06237ee1c9e1670f4376335c4357098e2",
+      "size": 62101551,
       "requires": [
         "original >= 1.0"
       ]
-    },
-    {
-      "id": "example-neighbourhood",
-      "name": "Neighbourhood (example of new objects)",
-      "version": "1.0.0",
-      "kind": "mod",
-      "licence": "CC0-1.0",
-      "authors": [
-        "OpenSGolf contributors"
-      ],
-      "description": "Roads, houses and a residents' association with levels, a panel, a tool and a map view. An example of what packs can add: copy it and make it your own.",
-      "url": "dist/example-neighbourhood-1.0.0.zip",
-      "sha256": "43b535381af482d65b93ebe9cdc62095ca199d589ed32a3c9da03f18fc6092f0",
-      "size": 23688,
-      "requires": []
-    },
-    {
-      "id": "example-rank-names",
-      "name": "New Rank Names (example)",
-      "version": "1.0.0",
-      "kind": "mod",
-      "licence": "CC0-1.0",
-      "authors": [
-        "OpenSGolf contributors"
-      ],
-      "description": "New names for the four course ranks. An example of changing the game's text.",
-      "url": "dist/example-rank-names-1.0.0.zip",
-      "sha256": "d53aca0efa768f6e93e15ba97326803ce590bc0a62cc923cdfbda3366a7732ed",
-      "size": 1341,
-      "requires": []
-    },
-    {
-      "id": "example-rich-start",
-      "name": "Rich Start (example)",
-      "version": "1.0.0",
-      "kind": "mod",
-      "licence": "CC0-1.0",
-      "authors": [
-        "OpenSGolf contributors"
-      ],
-      "description": "New games start with $300,000 instead of $100,000. The simplest possible mod: one number in one file.",
-      "url": "dist/example-rich-start-1.0.0.zip",
-      "sha256": "8e1eec9d5165802a8faab22e58811b9e1fbd90066a483029f84c28fb69a53d84",
-      "size": 1204,
-      "requires": []
-    },
-    {
-      "id": "example-scenario-desert-challenge",
-      "name": "Desert Challenge (example scenario)",
-      "version": "1.0.0",
-      "kind": "scenario",
-      "licence": "CC0-1.0",
-      "authors": [
-        "OpenSGolf contributors"
-      ],
-      "description": "Build a nine-hole desert course near Phoenix on a tight budget, then make it pay. An example of a scenario pack.",
-      "url": "dist/example-scenario-desert-challenge-1.0.0.zip",
-      "sha256": "e5151ca313c8e8f65e97c02633f0817e01127bf9f390e99e61d11cf90baee0c3",
-      "size": 1954,
-      "requires": []
-    },
-    {
-      "id": "example-scenario-hawaii",
-      "name": "Hawaii Resort (example scenario)",
-      "version": "1.0.0",
-      "kind": "scenario",
-      "licence": "CC0-1.0",
-      "authors": [
-        "OpenSGolf contributors"
-      ],
-      "description": "Build an 18-hole resort course in Hawaii by the end of 2005. An example scenario.",
-      "url": "dist/example-scenario-hawaii-1.0.0.zip",
-      "sha256": "755174ff34237e2cf4f3a8c914cff260608394bac1480f2424479939d72e55b2",
-      "size": 1787,
-      "requires": []
-    },
-    {
-      "id": "example-script-bonus",
-      "name": "Hole-in-One Bonus (example script)",
-      "version": "1.0.0",
-      "kind": "mod",
-      "licence": "CC0-1.0",
-      "authors": [
-        "OpenSGolf contributors"
-      ],
-      "description": "A sponsor pays a small bonus and tells you when a golfer makes a hole-in-one. An example of a game script.",
-      "url": "dist/example-script-bonus-1.0.0.zip",
-      "sha256": "4418e5975dca4d1082eb89564bdc8ac3a54e5200c8cf9af89b627a7a6d11dbd6",
-      "size": 1753,
-      "requires": []
-    },
-    {
-      "id": "example-script-sponsor",
-      "name": "Local Sponsor (example script)",
-      "version": "1.0.0",
-      "kind": "mod",
-      "licence": "CC0-1.0",
-      "authors": [
-        "OpenSGolf contributors"
-      ],
-      "description": "A local business pays $200 a month for every open hole. The shortest useful game script.",
-      "url": "dist/example-script-sponsor-1.0.0.zip",
-      "sha256": "6925f88974b9f9b96075f78890ff45f9f018742758221071336195c6c5d1e997",
-      "size": 1430,
-      "requires": []
-    },
-    {
-      "id": "example-staff-wages",
-      "name": "Staff Pay Rise (example)",
-      "version": "1.0.0",
-      "kind": "mod",
-      "licence": "CC0-1.0",
-      "authors": [
-        "OpenSGolf contributors"
-      ],
-      "description": "Every employee earns more: a harder game for experienced players. An example of changing staff.",
-      "url": "dist/example-staff-wages-1.0.0.zip",
-      "sha256": "93996963d0d1dc6d8067e1ab7b329e7c7a8191c3012ab0628f4debac81782955",
-      "size": 1356,
-      "requires": []
     }
   ]
 }

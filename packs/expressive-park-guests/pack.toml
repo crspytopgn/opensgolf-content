@@ -1,0 +1,10 @@
+[pack]
+id = "expressive-park-guests"
+name = "Expressive Park Guests"
+version = "1.0.0"
+kind = "mod"
+authors = ["NolanOnTheRiver"]
+license = "MIT"
+description = "Three new faces for your men golfers by NolanOnTheRiver: a cheerful, a grumpy and a sleepy park guest, each with three expressions. Pick them on the last page of the face picker in Customise Golfer."
+requires = []
+conflicts = []

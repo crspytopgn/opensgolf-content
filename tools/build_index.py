@@ -31,7 +31,8 @@ VERSION_RE = re.compile(r"^\d+\.\d+\.\d+$")
 SUSPECT = (".pcx", ".flc", ".bik", ".dta", ".chr", ".glf", ".pro", ".exe", ".dll")
 # OpenSGolf's own files with those types (the original game has none of these names)
 # (the m_z*.pcx: new faces, as Heads/ takes only .pcx files)
-OWN_FILES = {"pronames.dta", "m_zparkguest1.pcx", "m_zparkguest2.pcx", "m_zparkguest3.pcx"}
+OWN_FILES = {"pronames.dta", "m_zparkguest1.pcx", "m_zparkguest2.pcx", "m_zparkguest3.pcx",
+             "m_zparkguest1_2.pcx", "m_zparkguest1_3.pcx", "m_zparkguest1_4.pcx"}
 MAX_ZIP = 256 * 1024 * 1024
 
 

@@ -19,6 +19,6 @@ their own faces.
 
 ## Twelve expressions
 
-From OpenSGolf 0.9.26, tick **More golfer expressions** (Preferences > Extras > Looks) and golfers wearing the first face
+From OpenSGolf 0.9.27, tick **More golfer expressions** (Preferences > Extras > Looks) and golfers wearing the first face
 use all four of the author's strips: ecstatic, neutral, rage; excited, unimpressed, grumpy; content, bored, exhausted;
 furious, queasy, nauseous. The extra strips are in `gfx/Heads/Expressions/`. Older versions ignore them.

@@ -6,7 +6,8 @@ curved tile roofs. It is a property of its own on the other side of the world ma
 * To use it: switch the pack on in **Content packs** and restart. On the world map, turn the globe and pick Kyoto.
 * It plays by Parkland's rules, with rolling land, a pagoda and a torii gate to start with, and at least three ponds.
 * It works with your own copy of SimGolf and with the free graphics.
-* Golfers, staff and animals are your game's own. The see-through picture while you place a putting green or a driving range
+* Red-crowned cranes and sika deer live here in place of Parkland's animals.
+* Golfers and staff are your game's own. The see-through picture while you place a putting green or a driving range
   is still the ordinary one.
 * A course saved here opens without the pack too. It then looks like an ordinary Parkland course.
 * It needs the OpenSGolf version that brings world packs (mod API 4).

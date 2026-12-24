@@ -26,3 +26,5 @@ STR_DESIGN_TREE_MAPLE                   :Red maple
 STR_DESIGN_TREE_CYPRESS                 :Cedar
 STR_DESIGN_TREE_ORNAMENTAL              :Golden maple
 STR_DESIGN_TREE_PEACH                   :Pink cherry
+STR_ANIMAL_CRANE                        :Red-crowned crane
+STR_ANIMAL_ELK                          :Sika deer

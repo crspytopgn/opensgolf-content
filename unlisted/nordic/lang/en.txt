@@ -1,0 +1,76 @@
+# Names this world gives the pieces it draws in its own way
+STR_LANDMARK_LONG_SUNDIAL               :Arctic Circle signpost
+STR_LANDMARK_LONG_BARN                  :storehouse on stilts
+STR_LANDMARK_LONG_STONEHENGE            :ring of carved rune stones
+STR_LANDMARK_LONG_WATER_MILL            :red post windmill
+STR_LANDMARK_LONG_ROCK_FACE             :frozen waterfall
+STR_LANDMARK_LONG_STATUE                :jolly snowman
+STR_LANDMARK_LONG_PAGODA                :dragon-headed stave church
+STR_LANDMARK_LONG_CANNON                :sleigh full of presents
+STR_LANDMARK_SUNDIAL                    :signpost
+STR_LANDMARK_BARN                       :storehouse
+STR_LANDMARK_STONEHENGE                 :rune stones
+STR_LANDMARK_WATER_MILL                 :windmill
+STR_LANDMARK_WATER_TOWER                :ski jump
+STR_LANDMARK_ROCK_FACE                  :frozen waterfall
+STR_LANDMARK_STATUE                     :snowman
+STR_LANDMARK_PAGODA                     :stave church
+STR_LANDMARK_CANNON                     :present sleigh
+STR_DEMOLISH_WATER_TOWER                :ski jump
+STR_ANIMAL_CRANE                        :Red fox
+STR_ANIMAL_ELK                          :Reindeer
+STR_TILE_MAPLE_TREE                     :Birch
+STR_TILE_TREE                           :Birch
+STR_TILE_PINE_TREE                      :Snowy pine
+STR_TILE_PINE                           :Snowy pine
+STR_TILE_PALM_TREE                      :Snow ghost
+STR_TILE_ELM_TREE                       :Lantern ash
+STR_TILE_BRUSH                          :Frosted heather
+STR_TILE_WATER                          :Frozen lake
+STR_PAINT_PINE_TREE                     :Snowy pine
+STR_PAINT_PALM_TREE                     :Snow ghost
+STR_PAINT_WATER_SHALLOW                 :Ice shallow
+STR_PAINT_WATER_MIDDLE                  :Ice middle
+STR_PAINT_WATER_DEEP                    :Ice deep
+STR_TERRAIN_TREE                        :birch
+STR_TERRAIN_PINE_TREE                   :snowy pine
+STR_TERRAIN_PALM_TREE                   :snow ghost
+STR_TERRAIN_ELM_TREE                    :lantern ash
+STR_TERRAIN_BRUSH                       :frosted heather
+STR_TERRAIN_WATER                       :ice
+STR_THEME_TERRAIN_MAPLE_TREE            :birch
+STR_THEME_TERRAIN_MAPLE_TREE_PLURAL     :birches
+STR_THEME_TERRAIN_PINE                  :snowy pine
+STR_THEME_TERRAIN_PINE_PLURAL           :snowy pines
+STR_THEME_TERRAIN_BRUSH                 :frosted heather
+STR_THEME_TERRAIN_BRUSH_PLURAL          :frosted heather
+STR_THOUGHT_TERRAIN_BRUSH               :heather
+STR_THOUGHT_TERRAIN_BRUSH_GROUP         :heather
+STR_THOUGHT_TERRAIN_TREE                :birch
+STR_THOUGHT_TERRAIN_TREE_GROUP          :birches
+STR_THOUGHT_TERRAIN_PINE                :pine
+STR_THOUGHT_TERRAIN_PINE_GROUP          :pines
+STR_THOUGHT_TERRAIN_PALM                :snow ghost
+STR_THOUGHT_TERRAIN_PALM_GROUP          :snow ghosts
+STR_THOUGHT_TERRAIN_ELM                 :lantern ash
+STR_THOUGHT_TERRAIN_ELM_GROUP           :lantern ashes
+STR_THOUGHT_TERRAIN_WATER               :ice
+STR_THOUGHT_TERRAIN_WATER_GROUP         :ice
+STR_BUILDING_RESORT_HOTEL               :Ice Hotel
+STR_BUILDING_SNACK_BAR                  :Grill Hut
+STR_BUILDING_CART_GARAGE                :Sled Barn
+STR_BUILDING_MARINA                     :Longship House
+STR_BUILDING_WILLOW_TREE                :Weeping Birch
+STR_DESIGN_TREE_WILLOW                  :Weeping birch
+STR_DESIGN_TREE_PLUM                    :Winter cherry
+STR_DESIGN_TREE_DOGWOOD                 :Red osier
+STR_DESIGN_TREE_ELM                     :Lantern ash
+STR_DESIGN_TREE_MAPLE                   :Rowan
+STR_DESIGN_TREE_CYPRESS                 :Christmas tree
+STR_DESIGN_TREE_ORNAMENTAL              :Blue spruce
+STR_DESIGN_TREE_PEACH                   :Frosted apple
+STR_DESIGN_BENCH_BOX                    :Stone bench
+STR_DESIGN_BENCH_RED                    :Red bench
+STR_DESIGN_BENCH_ROUND                  :Slab bench
+STR_DESIGN_BENCH_BACKLESS               :Log bench
+STR_DESIGN_BENCH_LOVERS                 :Fireside settle

@@ -1,0 +1,10 @@
+[pack]
+id = "nordic"
+name = "Nordic winter"
+version = "1.0.0"
+kind = "mod"
+authors = ["OpenSGolf"]
+license = "CC-BY-SA-4.0"
+api = 4
+world = "nordic"
+description = "A new world: Lapland in midwinter, with snowy ground, frozen lakes, log cabins, a stave church, reindeer and foxes. Turn the globe on the world map to find it."

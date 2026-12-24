@@ -1,0 +1,16 @@
+[[property]]
+id = "nordic"
+index = 25
+name = "Lapland"
+course = "Northern Lights"
+bonus = "Free Stave Church"
+map_x = 184
+map_y = 131
+theme = "parkland"
+coast = "inland"
+relief = "rolling"
+rain = 15
+snow = 100
+landmarks = ["pagoda", "sundial"]
+ponds = 3
+frozen = true

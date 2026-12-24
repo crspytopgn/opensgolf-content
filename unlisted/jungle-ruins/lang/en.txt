@@ -1,0 +1,59 @@
+# Names this world gives the pieces it draws in its own way
+STR_LANDMARK_LONG_SUNDIAL               :carved stone sun wheel
+STR_LANDMARK_LONG_BARN                  :serpent temple gate
+STR_LANDMARK_LONG_CANNON                :explorers' camp
+STR_LANDMARK_LONG_STONEHENGE            :ring of carved pillars
+STR_LANDMARK_LONG_WATER_MILL            :old water wheel
+STR_LANDMARK_LONG_ROCK_FACE             :smiling face tower
+STR_LANDMARK_LONG_STATUE                :stone tiger statue
+STR_LANDMARK_LONG_LIGHTHOUSE            :stone fire tower
+STR_LANDMARK_LONG_BUDDHA                :seated stone king
+STR_LANDMARK_LONG_WINDMILL              :temple waterfall
+STR_LANDMARK_LONG_HISTORIC_STATUE       :row of stone guardians
+STR_LANDMARK_LONG_EASTER_ISLAND         :jungle tree house
+STR_LANDMARK_LONG_PAGODA                :towering jungle temple
+STR_LANDMARK_LONG_HATTERAS              :jade-domed observatory
+STR_LANDMARK_LONG_ORIENTAL_HOUSE        :hidden shrine
+STR_LANDMARK_LONG_TARPIT                :sacred lily pool
+STR_LANDMARK_SUNDIAL                    :sun wheel
+STR_LANDMARK_BARN                       :serpent gate
+STR_LANDMARK_CANNON                     :explorers' camp
+STR_LANDMARK_STONEHENGE                 :carved pillars
+STR_LANDMARK_WATER_MILL                 :water wheel
+STR_LANDMARK_ROCK_FACE                  :face tower
+STR_LANDMARK_STATUE                     :tiger statue
+STR_LANDMARK_LIGHTHOUSE                 :fire tower
+STR_LANDMARK_BUDDHA                     :stone king
+STR_LANDMARK_WINDMILL                   :temple waterfall
+STR_LANDMARK_HISTORIC_STATUE            :stone guardians
+STR_LANDMARK_EASTER_ISLAND              :tree house
+STR_LANDMARK_PAGODA                     :temple tower
+STR_LANDMARK_HATTERAS                   :observatory
+STR_LANDMARK_ORIENTAL_HOUSE             :hidden shrine
+STR_LANDMARK_TARPIT                     :lily pool
+STR_LANDMARK_WATER_TOWER                :rickety lookout
+STR_LANDMARK_RADIO_ANTENNA              :radio mast
+STR_LANDMARK_OIL_PUMP                   :old dig site
+STR_TILE_MAPLE_TREE                     :Kapok tree
+STR_TILE_TREE                           :Kapok tree
+STR_TILE_PALM_TREE                      :Banana plant
+STR_TILE_PINE_TREE                      :Tree fern
+STR_TILE_ELM_TREE                       :Banyan tree
+STR_TERRAIN_TREE                        :kapok tree
+STR_TERRAIN_PALM_TREE                   :banana plant
+STR_TERRAIN_PINE_TREE                   :tree fern
+STR_TERRAIN_ELM_TREE                    :banyan tree
+STR_THOUGHT_TERRAIN_PINE                :tree fern
+STR_THOUGHT_TERRAIN_PINE_GROUP          :tree ferns
+STR_THOUGHT_TERRAIN_PALM                :banana plant
+STR_THOUGHT_TERRAIN_PALM_GROUP          :banana plants
+STR_THOUGHT_TERRAIN_ELM                 :banyan
+STR_THOUGHT_TERRAIN_ELM_GROUP           :banyans
+STR_THEME_TERRAIN_MAPLE_TREE            :kapok tree
+STR_THEME_TERRAIN_MAPLE_TREE_PLURAL     :kapok trees
+STR_THEME_TERRAIN_PINE                  :tree fern
+STR_THEME_TERRAIN_PINE_PLURAL           :tree ferns
+STR_BUILDING_SNACK_BAR                  :Juice Bar
+STR_BUILDING_WILLOW_TREE                :Orchid Tree
+STR_ANIMAL_ELK                          :Tiger
+STR_ANIMAL_CRANE                        :Parrot

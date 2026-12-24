@@ -1,0 +1,15 @@
+[[property]]
+id = "jungle-ruins"
+index = 21
+name = "Cambodia"
+course = "Lost Temple"
+bonus = "Free Temple Tower"
+map_x = 280
+map_y = 285
+theme = "parkland"
+coast = "inland"
+relief = "hilly"
+rain = 45
+snow = 0
+ponds = 3
+landmarks = ["pagoda", "windmill"]

@@ -1,0 +1,10 @@
+[pack]
+id = "jungle-ruins"
+name = "Jungle ruins"
+version = "1.0.0"
+kind = "mod"
+authors = ["OpenSGolf"]
+license = "CC-BY-SA-4.0"
+api = 4
+world = "jungle-ruins"
+description = "A new world: Cambodia, with overgrown stone temples, waterfalls, vines, tigers and parrots. Turn the globe on the world map to find it."

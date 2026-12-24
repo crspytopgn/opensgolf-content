@@ -11,5 +11,6 @@ coast = "inland"
 relief = "rolling"
 rain = 0
 snow = 0
+airless = true
 ponds = 2
 landmarks = ["pagoda", "sundial"]

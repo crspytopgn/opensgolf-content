@@ -7,7 +7,7 @@ world map's globe; every other course stays as it is.
 * To use it: switch the pack on in **Content packs** and restart. On the world map, turn the globe and pick The Moon.
 * It plays by Parkland's rules, with rolling land, a rocket and a famous footprint to start with, at least two ponds, and no rain.
 * It works with your own copy of SimGolf and with the free graphics.
-* With Enhanced graphics and Time of day on, the domes, lamps, crystals and landing lights glow after dark.
+* With Enhanced graphics the sky is black and full of stars, by day too. With Time of day on, the domes, lamps, crystals and landing lights glow after dark.
 * Golfers and staff are your game's own, so nobody wears a space suit. The see-through picture while you place a putting
   green or a driving range is still the ordinary one.
 * A course saved here opens without the pack too. It then looks like an ordinary Parkland course.

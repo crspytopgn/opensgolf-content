@@ -1,0 +1,15 @@
+[[property]]
+id = "moon-base"
+index = 29
+name = "The Moon"
+course = "Earthrise Links"
+bonus = "Free Moon Rocket"
+map_x = 176
+map_y = 159
+theme = "parkland"
+coast = "inland"
+relief = "rolling"
+rain = 0
+snow = 0
+ponds = 2
+landmarks = ["pagoda", "sundial"]

@@ -1,0 +1,10 @@
+[pack]
+id = "moon-base"
+name = "Moon Base"
+version = "1.0.0"
+kind = "mod"
+authors = ["OpenSGolf"]
+license = "CC-BY-SA-4.0"
+api = 4
+world = "moon-base"
+description = "A new world: the Moon, with green turf laid on grey dust, craters for bunkers, dome buildings, crystal trees, silver hares and a rocket on its pad. Turn the globe on the world map to find it."

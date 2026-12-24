@@ -1,0 +1,68 @@
+# Names this world gives the pieces it draws in its own way
+STR_LANDMARK_LONG_SUNDIAL               :famous first footprint
+STR_LANDMARK_LONG_BARN                  :glass moon greenhouse
+STR_LANDMARK_LONG_ROCK_FACE             :crystal-filled meteor
+STR_LANDMARK_LONG_WATER_MILL            :great radio dish
+STR_LANDMARK_LONG_PAGODA                :moon rocket on its pad
+STR_LANDMARK_LONG_CANNON                :retired moon rover
+STR_LANDMARK_LONG_STONEHENGE            :ring of blue crystals
+STR_LANDMARK_LONG_STATUE                :moon golfer statue
+STR_LANDMARK_SUNDIAL                    :first footprint
+STR_LANDMARK_BARN                       :greenhouse
+STR_LANDMARK_ROCK_FACE                  :crystal meteor
+STR_LANDMARK_WATER_MILL                 :radio dish
+STR_LANDMARK_PAGODA                     :moon rocket
+STR_LANDMARK_CANNON                     :moon rover
+STR_LANDMARK_STONEHENGE                 :crystal ring
+STR_LANDMARK_STATUE                     :moon golfer
+STR_LANDMARK_WATER_TOWER                :air and water tank
+STR_TILE_MAPLE_TREE                     :Puffball tree
+STR_TILE_TREE                           :Puffball tree
+STR_TILE_PALM_TREE                      :Lantern tree
+STR_TILE_PINE_TREE                      :Ice pine
+STR_TILE_PINE                           :Ice pine
+STR_TILE_ELM_TREE                       :Oak in a dome
+STR_TILE_BRUSH                          :Crystals
+STR_TILE_ROCKS                          :Moon rocks
+STR_TERRAIN_TREE                        :puffball tree
+STR_TERRAIN_PALM_TREE                   :lantern tree
+STR_TERRAIN_PINE_TREE                   :ice pine
+STR_TERRAIN_ELM_TREE                    :oak in a dome
+STR_TERRAIN_BRUSH                       :crystals
+STR_TERRAIN_ROCKS                       :moon rocks
+STR_THEME_TERRAIN_MAPLE_TREE            :puffball tree
+STR_THEME_TERRAIN_MAPLE_TREE_PLURAL     :puffball trees
+STR_THEME_TERRAIN_PINE                  :ice pine
+STR_THEME_TERRAIN_PINE_PLURAL           :ice pines
+STR_THEME_TERRAIN_BRUSH                 :crystals
+STR_THEME_TERRAIN_BRUSH_PLURAL          :crystals
+STR_THOUGHT_TERRAIN_PALM                :lantern tree
+STR_THOUGHT_TERRAIN_PALM_GROUP          :lantern trees
+STR_THOUGHT_TERRAIN_PINE                :ice pine
+STR_THOUGHT_TERRAIN_PINE_GROUP          :ice pines
+STR_THOUGHT_TERRAIN_ELM                 :oak in a dome
+STR_THOUGHT_TERRAIN_ELM_GROUP           :oaks in domes
+STR_THOUGHT_TERRAIN_BRUSH               :crystal patch
+STR_THOUGHT_TERRAIN_BRUSH_GROUP         :crystals
+STR_THOUGHT_TERRAIN_ROCKS               :moon rock
+STR_THOUGHT_TERRAIN_ROCKS_GROUP         :moon rocks
+STR_BUILDING_SNACK_BAR                  :Moon Cheese Diner
+STR_BUILDING_CART_GARAGE                :Rover Garage
+STR_BUILDING_RESORT_HOTEL               :Lunar Hotel
+STR_BUILDING_WILLOW_TREE                :Light Willow
+STR_DESIGN_TREE_ELM                     :Oak in a dome
+STR_DESIGN_TREE_PLUM                    :Plum in a dome
+STR_DESIGN_TREE_DOGWOOD                 :Dogwood in a dome
+STR_DESIGN_TREE_CYPRESS                 :Cypress in a dome
+STR_DESIGN_TREE_PEACH                   :Peach in a dome
+STR_DESIGN_TREE_MAPLE                   :Maple in a dome
+STR_DESIGN_TREE_ORNAMENTAL              :Orange in a dome
+STR_DESIGN_BENCH_BOX                    :Moon rock bench
+STR_DESIGN_BENCH_RED                    :Orange bench
+STR_DESIGN_BENCH_ROUND                  :Tank bench
+STR_DESIGN_BENCH_BACKLESS               :Light bench
+STR_DESIGN_BENCH_LOVERS                 :Bubble seat
+STR_ANIMAL_CRANE                        :Moon hare
+STR_ANIMAL_ELK                          :Lawn robot
+STR_BUILDING_AIRSTRIP                   :Spaceport
+STR_BUILDING_MARINA                     :Hovercraft Dock

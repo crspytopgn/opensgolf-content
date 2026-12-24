@@ -1,0 +1,10 @@
+[pack]
+id = "volcanic-islands"
+name = "Volcanic islands"
+version = "1.0.0"
+kind = "mod"
+authors = ["OpenSGolf"]
+license = "CC-BY-SA-4.0"
+api = 4
+world = "volcanic-islands"
+description = "A new world: Java, with black lava, bright green fairways, steaming springs and a volcano that glows at night. Turn the globe on the world map to find it."

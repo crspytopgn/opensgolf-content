@@ -1,0 +1,47 @@
+# Names this world gives the pieces it draws in its own way
+STR_LANDMARK_LONG_PAGODA                :smoking volcano
+STR_LANDMARK_LONG_SUNDIAL               :steaming hot springs
+STR_LANDMARK_LONG_BARN                  :carved fire stone
+STR_LANDMARK_LONG_ROCK_FACE             :basalt arch
+STR_LANDMARK_PAGODA                     :volcano
+STR_LANDMARK_SUNDIAL                    :hot springs
+STR_LANDMARK_BARN                       :fire stone
+STR_LANDMARK_ROCK_FACE                  :basalt arch
+STR_TILE_MAPLE_TREE                     :Flame tree
+STR_TILE_TREE                           :Flame tree
+STR_TILE_PALM_TREE                      :Tree fern
+STR_TILE_PINE_TREE                      :Island pine
+STR_TILE_ELM_TREE                       :Dragon tree
+STR_TERRAIN_TREE                        :flame tree
+STR_TERRAIN_PALM_TREE                   :tree fern
+STR_TERRAIN_PINE_TREE                   :island pine
+STR_TERRAIN_ELM_TREE                    :dragon tree
+STR_TERRAIN_WETLANDS                    :lava field
+STR_TERRAIN_MARSH                       :lava field
+STR_THEME_TERRAIN_WETLANDS              :lava field
+STR_THEME_TERRAIN_WETLANDS_PLURAL       :lava field
+STR_TILE_STREAM                         :Lava stream
+STR_THEME_TERRAIN_STREAM                :lava stream
+STR_THEME_TERRAIN_STREAM_PLURAL         :lava streams
+STR_TERRAIN_RAVINE                      :lava stream
+STR_THOUGHT_TERRAIN_RAVINE              :lava
+STR_THOUGHT_TERRAIN_RAVINE_GROUP        :lava
+STR_THEME_TERRAIN_MAPLE_TREE            :flame tree
+STR_THEME_TERRAIN_MAPLE_TREE_PLURAL     :flame trees
+STR_THOUGHT_TERRAIN_PALM                :fern
+STR_THOUGHT_TERRAIN_PALM_GROUP          :ferns
+STR_THOUGHT_TERRAIN_ELM                 :dragon tree
+STR_THOUGHT_TERRAIN_ELM_GROUP           :dragon trees
+STR_THOUGHT_TERRAIN_WETLANDS            :lava
+STR_THOUGHT_TERRAIN_WETLANDS_GROUP      :lava
+STR_THOUGHT_TERRAIN_MARSH               :lava
+STR_THOUGHT_TERRAIN_MARSH_GROUP         :lava
+STR_BUILDING_WILLOW_TREE                :Shower Tree
+STR_DESIGN_TREE_WILLOW                  :Pink shower tree
+STR_DESIGN_TREE_PLUM                    :Jacaranda
+STR_DESIGN_TREE_DOGWOOD                 :White shower tree
+STR_DESIGN_TREE_ELM                     :Dragon tree
+STR_DESIGN_TREE_MAPLE                   :Flame tree
+STR_DESIGN_TREE_CYPRESS                 :Island pine
+STR_DESIGN_TREE_ORNAMENTAL              :Golden shower tree
+STR_DESIGN_TREE_PEACH                   :Coral shower tree

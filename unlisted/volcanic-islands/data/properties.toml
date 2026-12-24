@@ -1,0 +1,16 @@
+[[property]]
+id = "volcanic-islands"
+index = 19
+name = "Java"
+course = "Fire Mountain"
+bonus = "Free Volcano"
+map_x = 293
+map_y = 360
+theme = "parkland"
+coast = "island"
+relief = "rolling"
+rain = 35
+snow = 0
+landmarks = ["pagoda", "sundial"]
+wetlands = 3
+molten = true

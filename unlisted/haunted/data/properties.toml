@@ -12,4 +12,5 @@ relief = "hilly"
 rain = 35
 snow = 20
 ponds = 2
+foggy = true
 landmarks = ["sundial", "barn"]

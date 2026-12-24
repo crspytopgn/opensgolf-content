@@ -1,0 +1,10 @@
+[pack]
+id = "haunted"
+name = "Haunted"
+version = "1.0.0"
+kind = "mod"
+authors = ["OpenSGolf"]
+license = "CC-BY-SA-4.0"
+api = 4
+world = "haunted"
+description = "A new world: Transylvania, with a gothic mansion, crooked trees, graveyards, black cats and a few friendly ghosts. Turn the globe on the world map to find it."

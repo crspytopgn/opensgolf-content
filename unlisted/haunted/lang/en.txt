@@ -1,0 +1,66 @@
+# Names this world gives the pieces it draws in its own way
+STR_LANDMARK_LONG_SUNDIAL               :old family graveyard
+STR_LANDMARK_LONG_BARN                  :creaking cemetery gate
+STR_LANDMARK_LONG_ROCK_FACE             :monstrous grinning pumpkin
+STR_LANDMARK_LONG_WATER_MILL            :derelict windmill
+STR_LANDMARK_LONG_PAGODA                :ruined bell tower
+STR_LANDMARK_SUNDIAL                    :graveyard
+STR_LANDMARK_BARN                       :cemetery gate
+STR_LANDMARK_ROCK_FACE                  :giant pumpkin
+STR_LANDMARK_WATER_MILL                 :derelict windmill
+STR_LANDMARK_PAGODA                     :ruined bell tower
+STR_TILE_MAPLE_TREE                     :Crooked tree
+STR_TILE_TREE                           :Crooked tree
+STR_TILE_PALM_TREE                      :Giant toadstools
+STR_TILE_PINE_TREE                      :Graveyard yew
+STR_TILE_PINE                           :Graveyard yew
+STR_TILE_ELM_TREE                       :Scowling oak
+STR_TILE_BRUSH                          :Pumpkin patch
+STR_TILE_ROCKS                          :Fallen headstones
+STR_TERRAIN_TREE                        :crooked tree
+STR_TERRAIN_PALM_TREE                   :toadstools
+STR_TERRAIN_PINE_TREE                   :graveyard yew
+STR_TERRAIN_ELM_TREE                    :scowling oak
+STR_TERRAIN_BRUSH                       :pumpkin patch
+STR_TERRAIN_ROCKS                       :fallen headstones
+STR_THEME_TERRAIN_MAPLE_TREE            :crooked tree
+STR_THEME_TERRAIN_MAPLE_TREE_PLURAL     :crooked trees
+STR_THEME_TERRAIN_PINE                  :graveyard yew
+STR_THEME_TERRAIN_PINE_PLURAL           :graveyard yews
+STR_THEME_TERRAIN_BRUSH                 :pumpkin patch
+STR_THEME_TERRAIN_BRUSH_PLURAL          :pumpkin patch
+STR_THOUGHT_TERRAIN_PALM                :toadstool
+STR_THOUGHT_TERRAIN_PALM_GROUP          :toadstools
+STR_THOUGHT_TERRAIN_PINE                :yew
+STR_THOUGHT_TERRAIN_PINE_GROUP          :yews
+STR_THOUGHT_TERRAIN_ELM                 :scowling oak
+STR_THOUGHT_TERRAIN_ELM_GROUP           :scowling oaks
+STR_THOUGHT_TERRAIN_BRUSH               :pumpkin patch
+STR_THOUGHT_TERRAIN_BRUSH_GROUP         :pumpkins
+STR_THOUGHT_TERRAIN_ROCKS               :headstone
+STR_THOUGHT_TERRAIN_ROCKS_GROUP         :headstones
+STR_BUILDING_SNACK_BAR                  :Witch's Hut
+STR_BUILDING_CART_GARAGE                :Coach House
+STR_BUILDING_RESORT_HOTEL               :Grand Hotel
+STR_BUILDING_WILLOW_TREE                :Weeping Willow
+STR_DESIGN_TREE_ELM                     :Scowling oak
+STR_DESIGN_BENCH_BOX                    :Stone bench
+STR_DESIGN_BENCH_RED                    :Coffin bench
+STR_DESIGN_BENCH_ROUND                  :Iron bench
+STR_DESIGN_BENCH_BACKLESS               :Log bench
+STR_DESIGN_BENCH_LOVERS                 :Velvet settle
+STR_ANIMAL_CRANE                        :Black cat
+STR_ANIMAL_ELK                          :Ghost
+STR_LANDMARK_LONG_CANNON                :forgotten old hearse
+STR_LANDMARK_CANNON                     :old hearse
+STR_LANDMARK_LONG_STONEHENGE            :glowing ring of rune stones
+STR_LANDMARK_STONEHENGE                 :rune stones
+STR_LANDMARK_LONG_STATUE                :hooded stone angel
+STR_LANDMARK_STATUE                     :stone angel
+STR_LANDMARK_WATER_TOWER                :crooked water tower
+STR_DESIGN_TREE_PLUM                    :Raven tree
+STR_DESIGN_TREE_DOGWOOD                 :Ghostwood
+STR_DESIGN_TREE_CYPRESS                 :Churchyard cypress
+STR_DESIGN_TREE_PEACH                   :Poison apple
+STR_DESIGN_TREE_MAPLE                   :Blood maple
+STR_DESIGN_TREE_ORNAMENTAL              :Lantern tree

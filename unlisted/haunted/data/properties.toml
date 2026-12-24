@@ -1,0 +1,15 @@
+[[property]]
+id = "haunted"
+index = 23
+name = "Transylvania"
+course = "Raven's Hollow"
+bonus = "Free Graveyard"
+map_x = 122
+map_y = 153
+theme = "parkland"
+coast = "inland"
+relief = "hilly"
+rain = 35
+snow = 20
+ponds = 2
+landmarks = ["sundial", "barn"]

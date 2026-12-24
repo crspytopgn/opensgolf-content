@@ -1,0 +1,16 @@
+[[property]]
+id = "ancient-egypt"
+index = 24
+name = "Nile Valley"
+course = "Golden Sphinx"
+bonus = "Free Pyramid"
+map_x = 90
+map_y = 205
+theme = "parkland"
+coast = "inland"
+relief = "gentle"
+rain = 4
+snow = 0
+ponds = 8
+wetlands = 2
+landmarks = ["pagoda", "barn"]

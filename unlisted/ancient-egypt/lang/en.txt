@@ -1,0 +1,76 @@
+# Names this world gives the pieces it draws in its own way
+STR_LANDMARK_LONG_SUNDIAL               :granite obelisk sundial
+STR_LANDMARK_SUNDIAL                    :obelisk
+STR_LANDMARK_LONG_BARN                  :mighty stone sphinx
+STR_LANDMARK_BARN                       :sphinx
+STR_LANDMARK_LONG_STONEHENGE            :ruined hall of columns
+STR_LANDMARK_STONEHENGE                 :temple ruins
+STR_LANDMARK_LONG_WATER_MILL            :river water wheel
+STR_LANDMARK_WATER_MILL                 :water wheel
+STR_LANDMARK_LONG_ROCK_FACE             :temple of the four kings
+STR_LANDMARK_ROCK_FACE                  :cliff temple
+STR_LANDMARK_LONG_STATUE                :golden cat statue
+STR_LANDMARK_STATUE                     :golden cat
+STR_LANDMARK_LONG_PAGODA                :great pyramid
+STR_LANDMARK_PAGODA                     :pyramid
+STR_LANDMARK_LONG_CANNON                :golden war chariot
+STR_LANDMARK_CANNON                     :war chariot
+STR_LANDMARK_LONG_LIGHTHOUSE            :white harbour beacon
+STR_LANDMARK_LIGHTHOUSE                 :harbour beacon
+STR_LANDMARK_LONG_HATTERAS              :tall papyrus beacon
+STR_LANDMARK_HATTERAS                   :papyrus beacon
+STR_LANDMARK_LONG_BUDDHA                :giant seated king
+STR_LANDMARK_BUDDHA                     :seated king
+STR_LANDMARK_LONG_WINDMILL              :dipping well pole
+STR_LANDMARK_WINDMILL                   :well pole
+STR_LANDMARK_LONG_HISTORIC_STATUE       :black jackal on a golden shrine
+STR_LANDMARK_HISTORIC_STATUE            :golden shrine
+STR_LANDMARK_LONG_EASTER_ISLAND         :avenue of sphinxes
+STR_LANDMARK_EASTER_ISLAND              :sphinx avenue
+STR_LANDMARK_LONG_ORIENTAL_HOUSE        :painted garden pavilion
+STR_LANDMARK_ORIENTAL_HOUSE             :garden pavilion
+STR_LANDMARK_LONG_TARPIT                :sacred crocodile pool
+STR_LANDMARK_TARPIT                     :crocodile pool
+STR_LANDMARK_WATER_TOWER                :pigeon tower
+STR_LANDMARK_RADIO_ANTENNA              :signal tower
+STR_LANDMARK_OIL_PUMP                   :stone hoist
+STR_ANIMAL_CRANE                        :Ibis
+STR_ANIMAL_ELK                          :Camel
+STR_TILE_MAPLE_TREE                     :Date palm
+STR_TILE_TREE                           :Date palm
+STR_TILE_PINE_TREE                      :Tamarisk
+STR_TILE_PALM_TREE                      :Papyrus
+STR_TILE_ELM_TREE                       :Sycamore fig
+STR_TILE_BRUSH                          :Cornflowers
+STR_PAINT_PINE_TREE                     :Tamarisk
+STR_PAINT_PALM_TREE                     :Papyrus
+STR_TERRAIN_TREE                        :date palm
+STR_TERRAIN_PINE_TREE                   :tamarisk
+STR_TERRAIN_PALM_TREE                   :papyrus
+STR_TERRAIN_ELM_TREE                    :sycamore fig
+STR_TERRAIN_BRUSH                       :cornflowers
+STR_THEME_TERRAIN_MAPLE_TREE            :date palm
+STR_THEME_TERRAIN_MAPLE_TREE_PLURAL     :date palms
+STR_THEME_TERRAIN_BRUSH                 :cornflowers
+STR_THEME_TERRAIN_BRUSH_PLURAL          :cornflowers
+STR_THOUGHT_TERRAIN_BRUSH               :cornflowers
+STR_THOUGHT_TERRAIN_BRUSH_GROUP         :cornflowers
+STR_THOUGHT_TERRAIN_TREE                :date palm
+STR_THOUGHT_TERRAIN_TREE_GROUP          :date palms
+STR_THOUGHT_TERRAIN_PINE                :tamarisk
+STR_THOUGHT_TERRAIN_PINE_GROUP          :tamarisks
+STR_THOUGHT_TERRAIN_PALM                :papyrus
+STR_THOUGHT_TERRAIN_PALM_GROUP          :papyrus
+STR_THOUGHT_TERRAIN_ELM                 :sycamore fig
+STR_THOUGHT_TERRAIN_ELM_GROUP           :sycamore figs
+STR_BUILDING_RESORT_HOTEL               :Royal Palace
+STR_BUILDING_CART_GARAGE                :Chariot House
+STR_BUILDING_WILLOW_TREE                :Garden Tree
+STR_DESIGN_TREE_WILLOW                  :Nile willow
+STR_DESIGN_TREE_PLUM                    :Jacaranda
+STR_DESIGN_TREE_DOGWOOD                 :Moringa
+STR_DESIGN_TREE_ELM                     :Sycamore fig
+STR_DESIGN_TREE_MAPLE                   :Oleander
+STR_DESIGN_TREE_CYPRESS                 :Cypress
+STR_DESIGN_TREE_ORNAMENTAL              :Palm grove
+STR_DESIGN_TREE_PEACH                   :Golden acacia

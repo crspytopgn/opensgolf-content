@@ -1,0 +1,10 @@
+[pack]
+id = "ancient-egypt"
+name = "Ancient Egypt"
+version = "1.0.0"
+kind = "mod"
+authors = ["OpenSGolf"]
+license = "CC-BY-SA-4.0"
+api = 4
+world = "ancient-egypt"
+description = "A new world: the Nile Valley, with pyramids, sphinxes, palm oases, papyrus and the blue river. Turn the globe on the world map to find it."

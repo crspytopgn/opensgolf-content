@@ -1,0 +1,10 @@
+[pack]
+id = "alpine"
+name = "Alpine"
+version = "1.0.0"
+kind = "mod"
+authors = ["OpenSGolf"]
+license = "CC-BY-SA-4.0"
+api = 4
+world = "alpine"
+description = "A new world: the Swiss Alps, with timber chalets, snowy spruces, golden larches and cold blue lakes. Turn the globe on the world map to find it."

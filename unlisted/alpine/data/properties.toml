@@ -1,0 +1,15 @@
+[[property]]
+id = "alpine"
+index = 17
+name = "Swiss Alps"
+course = "Edelweiss Valley"
+bonus = "Free Water Mill"
+map_x = 109
+map_y = 147
+theme = "parkland"
+coast = "inland"
+ponds = 3
+relief = "hilly"
+rain = 25
+snow = 60
+landmarks = ["water-mill", "rock-face"]

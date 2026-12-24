@@ -1,0 +1,70 @@
+# Names this world gives the pieces it draws in its own way
+STR_LANDMARK_LONG_SUNDIAL               :hollowed-log fountain
+STR_LANDMARK_LONG_BARN                  :traditional hay barn
+STR_LANDMARK_LONG_CANNON                :mountain alphorn
+STR_LANDMARK_LONG_STONEHENGE            :covered wooden bridge
+STR_LANDMARK_LONG_WATER_MILL            :turning water mill
+STR_LANDMARK_LONG_ROCK_FACE             :snow-capped crag
+STR_LANDMARK_LONG_STATUE                :signposted summit cairn
+STR_LANDMARK_LONG_LIGHTHOUSE            :village clock tower
+STR_LANDMARK_LONG_BUDDHA                :peaceful herd of cows
+STR_LANDMARK_LONG_WINDMILL              :working cable car
+STR_LANDMARK_LONG_HISTORIC_STATUE       :bronze ibex
+STR_LANDMARK_LONG_EASTER_ISLAND         :carved wooden bear
+STR_LANDMARK_LONG_PAGODA                :mountain chapel
+STR_LANDMARK_LONG_HATTERAS              :timber lookout tower
+STR_LANDMARK_LONG_ORIENTAL_HOUSE        :giant cuckoo clock
+STR_LANDMARK_LONG_TARPIT                :spring-fed mountain tarn
+STR_LANDMARK_SUNDIAL                    :log fountain
+STR_LANDMARK_BARN                       :hay barn
+STR_LANDMARK_CANNON                     :alphorn
+STR_LANDMARK_STONEHENGE                 :covered bridge
+STR_LANDMARK_WATER_MILL                 :water mill
+STR_LANDMARK_ROCK_FACE                  :snowy crag
+STR_LANDMARK_STATUE                     :summit cairn
+STR_LANDMARK_LIGHTHOUSE                 :clock tower
+STR_LANDMARK_BUDDHA                     :cow pasture
+STR_LANDMARK_WINDMILL                   :cable car
+STR_LANDMARK_HISTORIC_STATUE            :ibex statue
+STR_LANDMARK_EASTER_ISLAND              :carved bear
+STR_LANDMARK_PAGODA                     :mountain chapel
+STR_LANDMARK_HATTERAS                   :lookout tower
+STR_LANDMARK_ORIENTAL_HOUSE             :cuckoo clock
+STR_LANDMARK_TARPIT                     :mountain tarn
+STR_TILE_MAPLE_TREE                     :Spruce
+STR_TILE_TREE                           :Spruce
+STR_TILE_PALM_TREE                      :Birch
+STR_TILE_PINE_TREE                      :Larch and fir
+STR_TILE_ELM_TREE                       :Stone pine
+STR_PAINT_PINE_TREE                     :Larch and fir
+STR_PAINT_PALM_TREE                     :Birch
+STR_TERRAIN_TREE                        :spruce
+STR_TERRAIN_PALM_TREE                   :birch
+STR_TERRAIN_PINE_TREE                   :larch
+STR_TERRAIN_ELM_TREE                    :stone pine
+STR_THEME_TERRAIN_MAPLE_TREE            :spruce
+STR_THEME_TERRAIN_MAPLE_TREE_PLURAL     :spruces
+STR_THOUGHT_TERRAIN_PALM                :birch
+STR_THOUGHT_TERRAIN_PALM_GROUP          :birches
+STR_THOUGHT_TERRAIN_PINE                :larch
+STR_THOUGHT_TERRAIN_PINE_GROUP          :larches
+STR_BUILDING_SNACK_BAR                  :Mountain Hut
+STR_BUILDING_WILLOW_TREE                :Alpenrose
+STR_BUILDING_MARINA                     :Boathouse
+STR_BUILDING_RESORT_HOTEL               :Chalet Hotel
+STR_DESIGN_TREE_WILLOW                  :Alpenrose
+STR_DESIGN_TREE_PLUM                    :Crab apple
+STR_DESIGN_TREE_DOGWOOD                 :Silver birch
+STR_DESIGN_TREE_MAPLE                   :Rowan
+STR_DESIGN_TREE_CYPRESS                 :Lone spruce
+STR_DESIGN_TREE_ORNAMENTAL              :Golden larch
+STR_DESIGN_TREE_PEACH                   :Wild pear
+STR_DESIGN_TREE_ELM                     :Old stone pine
+STR_DESIGN_BENCH_BOX                    :Split-log bench
+STR_DESIGN_BENCH_ROUND                  :Round flower bench
+STR_DESIGN_BENCH_BACKLESS               :Plank bench
+STR_DESIGN_FLOWERS_YELLOW               :Globeflowers
+STR_DESIGN_FLOWERS_ORANGE               :Arnica
+STR_DESIGN_FLOWERS_PURPLE               :Gentians
+STR_DESIGN_FLOWERS_WHITE                :Edelweiss
+STR_DESIGN_FLOWERS_RED                  :Red geraniums

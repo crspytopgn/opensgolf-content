@@ -1,0 +1,41 @@
+# Names this world gives the pieces it draws in its own way
+STR_LANDMARK_LONG_SUNDIAL               :story-telling campfire
+STR_LANDMARK_LONG_BARN                  :thatched lookout tower
+STR_LANDMARK_LONG_CANNON                :old safari truck
+STR_LANDMARK_LONG_STONEHENGE            :arch of stone tusks
+STR_LANDMARK_LONG_WATER_MILL            :creaking wind pump
+STR_LANDMARK_LONG_ROCK_FACE             :lion rock
+STR_LANDMARK_LONG_STATUE                :bronze elephant statue
+STR_LANDMARK_LONG_BUDDHA                :great carved mask
+STR_LANDMARK_LONG_EASTER_ISLAND         :towering termite mound
+STR_LANDMARK_LONG_PAGODA                :pair of giraffes
+STR_LANDMARK_SUNDIAL                    :campfire
+STR_LANDMARK_BARN                       :lookout tower
+STR_LANDMARK_CANNON                     :safari truck
+STR_LANDMARK_STONEHENGE                 :tusk arch
+STR_LANDMARK_WATER_MILL                 :wind pump
+STR_LANDMARK_ROCK_FACE                  :lion rock
+STR_LANDMARK_STATUE                     :elephant statue
+STR_LANDMARK_BUDDHA                     :carved mask
+STR_LANDMARK_EASTER_ISLAND              :termite mound
+STR_LANDMARK_PAGODA                     :giraffes
+STR_TILE_MAPLE_TREE                     :Acacia
+STR_TILE_TREE                           :Acacia
+STR_TILE_PINE_TREE                      :Savanna tree
+STR_TILE_PALM_TREE                      :Doum palm
+STR_TERRAIN_TREE                        :acacia
+STR_TERRAIN_PINE_TREE                   :savanna tree
+STR_TERRAIN_PALM_TREE                   :doum palm
+STR_THEME_TERRAIN_MAPLE_TREE            :acacia
+STR_THEME_TERRAIN_MAPLE_TREE_PLURAL     :acacias
+STR_BUILDING_WILLOW_TREE                :Fever Tree
+STR_DESIGN_TREE_WILLOW                  :Fever tree
+STR_DESIGN_TREE_ELM                     :Baobab
+STR_ANIMAL_ELK                          :Zebra
+STR_ANIMAL_CRANE                        :Elephant
+STR_DESIGN_TREE_PLUM                    :Jacaranda
+STR_DESIGN_TREE_DOGWOOD                 :Wild pear
+STR_DESIGN_TREE_MAPLE                   :Flame tree
+STR_DESIGN_TREE_CYPRESS                 :Borassus palm
+STR_DESIGN_TREE_ORNAMENTAL              :Candelabra tree
+STR_DESIGN_TREE_PEACH                   :Golden cassia

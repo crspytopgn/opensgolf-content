@@ -1,0 +1,15 @@
+[[property]]
+id = "safari"
+index = 18
+name = "Kenya"
+course = "Acacia Plains"
+bonus = "Free Lion Rock"
+map_x = 67
+map_y = 289
+theme = "parkland"
+coast = "inland"
+relief = "gentle"
+ponds = 3
+rain = 15
+snow = 0
+landmarks = ["rock-face", "barn"]

@@ -1,0 +1,10 @@
+[pack]
+id = "mediterranean"
+name = "Mediterranean"
+version = "1.0.0"
+kind = "mod"
+authors = ["OpenSGolf"]
+license = "CC-BY-SA-4.0"
+api = 4
+world = "mediterranean"
+description = "A new world: Corfu, with terracotta villas, olive groves, vineyards and white cliffs over a blue sea. Turn the globe on the world map to find it."

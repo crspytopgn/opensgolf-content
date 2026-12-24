@@ -1,0 +1,46 @@
+# Names this world gives the pieces it draws in its own way
+STR_LANDMARK_LONG_SUNDIAL               :marble fountain
+STR_LANDMARK_LONG_BARN                  :blue-domed chapel
+STR_LANDMARK_LONG_ROCK_FACE             :white cliff arch
+STR_LANDMARK_LONG_WINDMILL              :whitewashed island windmill
+STR_LANDMARK_LONG_PAGODA                :ancient temple
+STR_LANDMARK_SUNDIAL                    :fountain
+STR_LANDMARK_BARN                       :chapel
+STR_LANDMARK_ROCK_FACE                  :cliff arch
+STR_LANDMARK_PAGODA                     :ancient temple
+STR_TILE_MAPLE_TREE                     :Olive tree
+STR_TILE_TREE                           :Olive tree
+STR_TILE_PINE_TREE                      :Cypress
+STR_TILE_PALM_TREE                      :Date palm
+STR_TILE_BRUSH                          :Vineyard
+STR_TERRAIN_TREE                        :olive tree
+STR_TERRAIN_PINE_TREE                   :cypress
+STR_TERRAIN_PALM_TREE                   :date palm
+STR_TERRAIN_BRUSH                       :vineyard
+STR_THEME_TERRAIN_MAPLE_TREE            :olive tree
+STR_THEME_TERRAIN_MAPLE_TREE_PLURAL     :olive trees
+STR_THEME_TERRAIN_PINE                  :cypress
+STR_THEME_TERRAIN_PINE_PLURAL           :cypresses
+STR_THEME_TERRAIN_BRUSH                 :vineyard
+STR_THEME_TERRAIN_BRUSH_PLURAL          :vineyards
+STR_THOUGHT_TERRAIN_TREE                :olive tree
+STR_THOUGHT_TERRAIN_TREE_GROUP          :olive trees
+STR_THOUGHT_TERRAIN_PINE                :cypress
+STR_THOUGHT_TERRAIN_PINE_GROUP          :cypresses
+STR_THOUGHT_TERRAIN_BRUSH               :vines
+STR_THOUGHT_TERRAIN_BRUSH_GROUP         :vineyard
+STR_BUILDING_SNACK_BAR                  :Taverna
+STR_BUILDING_WILLOW_TREE                :Bougainvillea
+STR_DESIGN_TREE_WILLOW                  :Bougainvillea arbour
+STR_DESIGN_TREE_PLUM                    :Almond blossom
+STR_DESIGN_TREE_DOGWOOD                 :Fig tree
+STR_DESIGN_TREE_ELM                     :Ancient olive
+STR_DESIGN_TREE_MAPLE                   :Orange tree
+STR_DESIGN_TREE_CYPRESS                 :Tall cypress
+STR_DESIGN_TREE_ORNAMENTAL              :Umbrella pine
+STR_DESIGN_TREE_PEACH                   :Lemon tree
+STR_DESIGN_FLOWERS_PURPLE               :Purple lavender
+STR_DESIGN_FLOWERS_RED                  :Red geraniums
+STR_DESIGN_BED_PLAIN                    :vine rows
+STR_DESIGN_BED_CURVED                   :long rows
+STR_DESIGN_BED_WALLED                   :white-walled bed

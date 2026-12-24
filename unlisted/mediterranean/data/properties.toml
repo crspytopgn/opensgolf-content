@@ -1,0 +1,14 @@
+[[property]]
+id = "mediterranean"
+index = 22
+name = "Corfu"
+course = "White Cliffs"
+bonus = "Free Windmill"
+map_x = 98
+map_y = 170
+theme = "parkland"
+coast = "coast"
+relief = "hilly"
+rain = 10
+snow = 0
+landmarks = ["windmill"]

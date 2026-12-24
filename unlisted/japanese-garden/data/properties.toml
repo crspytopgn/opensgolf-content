@@ -1,0 +1,15 @@
+[[property]]
+id = "japanese-garden"
+index = 16
+name = "Kyoto"
+course = "Cherry Blossom"
+bonus = "Pagoda, Torii Gate"
+map_x = 350
+map_y = 230
+theme = "parkland"
+coast = "inland"
+relief = "rolling"
+rain = 25
+snow = 20
+landmarks = ["pagoda", "barn"]
+ponds = 3

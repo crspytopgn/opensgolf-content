@@ -1,0 +1,28 @@
+# Names this world gives the pieces it draws in its own way
+STR_LANDMARK_LONG_SUNDIAL               :raked zen garden
+STR_LANDMARK_LONG_BARN                  :vermilion torii gate
+STR_LANDMARK_LONG_ROCK_FACE             :arched red bridge
+STR_LANDMARK_SUNDIAL                    :zen garden
+STR_LANDMARK_BARN                       :torii gate
+STR_LANDMARK_ROCK_FACE                  :arched bridge
+STR_TILE_MAPLE_TREE                     :Cherry tree
+STR_TILE_TREE                           :Cherry tree
+STR_TILE_PALM_TREE                      :Bamboo
+STR_TILE_PINE_TREE                      :Garden pine
+STR_TERRAIN_TREE                        :cherry tree
+STR_TERRAIN_PALM_TREE                   :bamboo
+STR_TERRAIN_PINE_TREE                   :garden pine
+STR_THEME_TERRAIN_MAPLE_TREE            :cherry tree
+STR_THEME_TERRAIN_MAPLE_TREE_PLURAL     :cherry trees
+STR_THOUGHT_TERRAIN_PALM                :bamboo
+STR_THOUGHT_TERRAIN_PALM_GROUP          :bamboo
+STR_BUILDING_SNACK_BAR                  :Tea House
+STR_BUILDING_WILLOW_TREE                :Weeping Cherry
+STR_DESIGN_TREE_WILLOW                  :Weeping cherry
+STR_DESIGN_TREE_PLUM                    :Cherry tree
+STR_DESIGN_TREE_DOGWOOD                 :White cherry
+STR_DESIGN_TREE_ELM                     :Tall weeping cherry
+STR_DESIGN_TREE_MAPLE                   :Red maple
+STR_DESIGN_TREE_CYPRESS                 :Cedar
+STR_DESIGN_TREE_ORNAMENTAL              :Golden maple
+STR_DESIGN_TREE_PEACH                   :Pink cherry

@@ -1,0 +1,10 @@
+[pack]
+id = "japanese-garden"
+name = "Japanese garden"
+version = "1.0.0"
+kind = "mod"
+authors = ["OpenSGolf"]
+license = "CC-BY-SA-4.0"
+api = 4
+world = "japanese-garden"
+description = "A new world: Kyoto, with cherry blossom, red bridges and curved tile roofs. Turn the globe on the world map to find it."

@@ -1,0 +1,86 @@
+# Names this world gives the pieces it draws in its own way
+STR_LANDMARK_LONG_SUNDIAL               :giant ammonite fossil
+STR_LANDMARK_LONG_BARN                  :arch of giant ribs
+STR_LANDMARK_LONG_CANNON                :fossil dig
+STR_LANDMARK_LONG_STONEHENGE            :ring of giant claws
+STR_LANDMARK_LONG_WATER_MILL            :turning log water wheel
+STR_LANDMARK_LONG_ROCK_FACE             :cliff full of fossils
+STR_LANDMARK_LONG_STATUE                :statue of a plated dinosaur
+STR_LANDMARK_LONG_LIGHTHOUSE            :glowing egg beacon
+STR_LANDMARK_LONG_BUDDHA                :giant nest of eggs
+STR_LANDMARK_LONG_WINDMILL              :spouting geyser
+STR_LANDMARK_LONG_HISTORIC_STATUE       :three-horned skull
+STR_LANDMARK_LONG_EASTER_ISLAND         :statue of a long-necked dinosaur
+STR_LANDMARK_LONG_PAGODA                :towering T-rex skeleton
+STR_LANDMARK_LONG_HATTERAS              :flying reptiles' roost
+STR_LANDMARK_LONG_ORIENTAL_HOUSE        :fossil museum
+STR_LANDMARK_LONG_TARPIT                :old tar pit with a skeleton
+STR_LANDMARK_SUNDIAL                    :giant ammonite
+STR_LANDMARK_BARN                       :rib arch
+STR_LANDMARK_CANNON                     :fossil dig
+STR_LANDMARK_STONEHENGE                 :ring of claws
+STR_LANDMARK_WATER_MILL                 :water wheel
+STR_LANDMARK_ROCK_FACE                  :fossil cliff
+STR_LANDMARK_STATUE                     :plated dinosaur
+STR_LANDMARK_LIGHTHOUSE                 :egg beacon
+STR_LANDMARK_BUDDHA                     :giant nest
+STR_LANDMARK_WINDMILL                   :geyser
+STR_LANDMARK_HISTORIC_STATUE            :horned skull
+STR_LANDMARK_EASTER_ISLAND              :long-neck statue
+STR_LANDMARK_PAGODA                     :T-rex bones
+STR_LANDMARK_HATTERAS                   :reptile roost
+STR_LANDMARK_ORIENTAL_HOUSE             :fossil museum
+STR_LANDMARK_TARPIT                     :tar pit
+STR_LANDMARK_WATER_TOWER                :leaky egg tank
+STR_LANDMARK_RADIO_ANTENNA              :radio mast
+STR_LANDMARK_OIL_PUMP                   :nodding tar pump
+STR_DEMOLISH_WATER_TOWER                :leaky egg tank
+STR_DEMOLISH_OIL_PUMP                   :nodding tar pump
+STR_TILE_MAPLE_TREE                     :Ginkgo
+STR_TILE_TREE                           :Ginkgo
+STR_TILE_PINE_TREE                      :Monkey puzzle
+STR_TILE_PALM_TREE                      :Tree fern
+STR_TILE_ELM_TREE                       :Umbrella tree
+STR_TERRAIN_TREE                        :ginkgo
+STR_TERRAIN_PINE_TREE                   :monkey puzzle
+STR_TERRAIN_PALM_TREE                   :tree fern
+STR_TERRAIN_ELM_TREE                    :umbrella tree
+STR_THOUGHT_TERRAIN_TREE                :ginkgo
+STR_THOUGHT_TERRAIN_TREE_GROUP          :ginkgos
+STR_THOUGHT_TERRAIN_PINE                :monkey puzzle
+STR_THOUGHT_TERRAIN_PINE_GROUP          :monkey puzzles
+STR_THOUGHT_TERRAIN_PALM                :tree fern
+STR_THOUGHT_TERRAIN_PALM_GROUP          :tree ferns
+STR_THOUGHT_TERRAIN_ELM                 :umbrella tree
+STR_THOUGHT_TERRAIN_ELM_GROUP           :umbrella trees
+STR_THEME_TERRAIN_MAPLE_TREE            :ginkgo
+STR_THEME_TERRAIN_MAPLE_TREE_PLURAL     :ginkgos
+STR_THEME_TERRAIN_PINE                  :monkey puzzle
+STR_THEME_TERRAIN_PINE_PLURAL           :monkey puzzles
+STR_TILE_BRUSH                          :Fern thicket
+STR_TERRAIN_BRUSH                       :fern thicket
+STR_THEME_TERRAIN_BRUSH                 :fern thicket
+STR_THEME_TERRAIN_BRUSH_PLURAL          :fern thickets
+STR_THOUGHT_TERRAIN_BRUSH               :ferns
+STR_THOUGHT_TERRAIN_BRUSH_GROUP         :ferns
+STR_TERRAIN_WETLANDS                    :tar pits
+STR_THOUGHT_TERRAIN_WETLANDS            :tar pits
+STR_THOUGHT_TERRAIN_WETLANDS_GROUP      :tar pits
+STR_THEME_TERRAIN_WETLANDS              :tar pit
+STR_THEME_TERRAIN_WETLANDS_PLURAL       :tar pits
+STR_BUILDING_WILLOW_TREE                :Magnolia
+STR_DESIGN_TREE_WILLOW                  :Magnolia
+STR_DESIGN_TREE_PLUM                    :Young magnolia
+STR_DESIGN_TREE_DOGWOOD                 :Golden ginkgo
+STR_DESIGN_TREE_ELM                     :Umbrella tree
+STR_DESIGN_TREE_MAPLE                   :Bronze redwood
+STR_DESIGN_TREE_CYPRESS                 :Scale tree
+STR_DESIGN_TREE_ORNAMENTAL              :Giant horsetail
+STR_DESIGN_TREE_PEACH                   :Cycad
+STR_ANIMAL_ELK                          :Triceratops
+STR_ANIMAL_CRANE                        :Long-neck
+STR_TILE_WASTE_BUNKER                   :Tar pit
+STR_TERRAIN_WASTE_BUNKER                :tar pit
+STR_THOUGHT_TERRAIN_WASTE_BUNKER        :tar pit
+STR_THOUGHT_TERRAIN_WASTE_BUNKER_GROUP  :tar pits
+STR_PAINT_WASTE_BUNKER                  :Tar pit

@@ -1,0 +1,10 @@
+[pack]
+id = "dinosaur-island"
+name = "Dinosaur island"
+version = "1.0.0"
+kind = "mod"
+authors = ["OpenSGolf"]
+license = "CC-BY-SA-4.0"
+api = 4
+world = "dinosaur-island"
+description = "A new world: a lost island off Madagascar, with giant ferns, tar pits, fossil cliffs and roaming dinosaurs. Turn the globe on the world map to find it."

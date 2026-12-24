@@ -1,0 +1,15 @@
+[[property]]
+id = "dinosaur-island"
+index = 28
+name = "Madagascar"
+course = "Dinosaur Island"
+bonus = "Free T-Rex Bones"
+map_x = 96
+map_y = 344
+theme = "parkland"
+coast = "island"
+relief = "gentle"
+rain = 30
+snow = 0
+wetlands = 9
+landmarks = ["pagoda", "tarpit"]

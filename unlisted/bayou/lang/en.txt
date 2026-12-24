@@ -1,0 +1,69 @@
+# Names this world gives the pieces it draws in its own way
+STR_LANDMARK_LONG_SUNDIAL               :old pirogue full of irises
+STR_LANDMARK_LONG_BARN                  :ruined sugar mill chimney
+STR_LANDMARK_LONG_STONEHENGE            :lantern-lit zydeco stage
+STR_LANDMARK_LONG_WATER_MILL            :great red paddle wheel
+STR_LANDMARK_LONG_ROCK_FACE             :giant roadside alligator
+STR_LANDMARK_LONG_STATUE                :shining golden trumpet
+STR_LANDMARK_LONG_PAGODA                :giant cypress treehouse
+STR_LANDMARK_LONG_CANNON                :pirate's cannon and treasure
+STR_LANDMARK_SUNDIAL                    :iris pirogue
+STR_LANDMARK_BARN                       :sugar mill
+STR_LANDMARK_STONEHENGE                 :zydeco stage
+STR_LANDMARK_WATER_MILL                 :paddle wheel
+STR_LANDMARK_ROCK_FACE                  :giant alligator
+STR_LANDMARK_STATUE                     :golden trumpet
+STR_LANDMARK_PAGODA                     :treehouse
+STR_LANDMARK_CANNON                     :pirate's cannon
+STR_LANDMARK_WATER_TOWER                :cypress water tank
+STR_ANIMAL_CRANE                        :Roseate spoonbill
+STR_ANIMAL_ELK                          :Alligator
+STR_TILE_MAPLE_TREE                     :Bald cypress
+STR_TILE_TREE                           :Bald cypress
+STR_TILE_PINE_TREE                      :Longleaf pine
+STR_TILE_PINE                           :Longleaf pine
+STR_TILE_PALM_TREE                      :Palmetto
+STR_TILE_ELM_TREE                       :Live oak
+STR_TILE_BRUSH                          :Azaleas
+STR_TILE_ROCKS                          :Cypress knees
+STR_TILE_MOUND                          :Marsh grass
+STR_PAINT_PINE_TREE                     :Longleaf pine
+STR_PAINT_PALM_TREE                     :Palmetto
+STR_TERRAIN_TREE                        :bald cypress
+STR_TERRAIN_PINE_TREE                   :longleaf pine
+STR_TERRAIN_PALM_TREE                   :palmetto
+STR_TERRAIN_ELM_TREE                    :live oak
+STR_TERRAIN_BRUSH                       :azaleas
+STR_TERRAIN_ROCKS                       :cypress knees
+STR_THEME_TERRAIN_MAPLE_TREE            :bald cypress
+STR_THEME_TERRAIN_MAPLE_TREE_PLURAL     :bald cypresses
+STR_THEME_TERRAIN_PINE                  :longleaf pine
+STR_THEME_TERRAIN_PINE_PLURAL           :longleaf pines
+STR_THEME_TERRAIN_BRUSH                 :azaleas
+STR_THEME_TERRAIN_BRUSH_PLURAL          :azaleas
+STR_THOUGHT_TERRAIN_TREE                :cypress
+STR_THOUGHT_TERRAIN_TREE_GROUP          :cypresses
+STR_THOUGHT_TERRAIN_PINE                :pine
+STR_THOUGHT_TERRAIN_PINE_GROUP          :pines
+STR_THOUGHT_TERRAIN_PALM                :palmetto
+STR_THOUGHT_TERRAIN_PALM_GROUP          :palmettos
+STR_THOUGHT_TERRAIN_ELM                 :live oak
+STR_THOUGHT_TERRAIN_ELM_GROUP           :live oaks
+STR_THOUGHT_TERRAIN_BRUSH               :azalea
+STR_THOUGHT_TERRAIN_BRUSH_GROUP         :azaleas
+STR_THOUGHT_TERRAIN_ROCKS               :cypress knee
+STR_THOUGHT_TERRAIN_ROCKS_GROUP         :cypress knees
+STR_BUILDING_SNACK_BAR                  :Crawfish Shack
+STR_BUILDING_CART_GARAGE                :Buggy Barn
+STR_BUILDING_RESORT_HOTEL               :French Quarter Hotel
+STR_BUILDING_MARINA                     :Swamp Landing
+STR_BUILDING_WILLOW_TREE                :Willow Tree
+STR_DESIGN_TREE_WILLOW                  :Black willow
+STR_DESIGN_TREE_PLUM                    :Crepe myrtle
+STR_DESIGN_TREE_DOGWOOD                 :Flowering dogwood
+STR_DESIGN_TREE_ELM                     :Live oak
+STR_DESIGN_TREE_MAPLE                   :Swamp maple
+STR_DESIGN_TREE_CYPRESS                 :Pond cypress
+STR_DESIGN_TREE_ORNAMENTAL              :Magnolia
+STR_DESIGN_TREE_PEACH                   :Mimosa
+STR_DESIGN_BENCH_PARK                   :Porch swing

@@ -1,0 +1,10 @@
+[pack]
+id = "bayou"
+name = "Louisiana bayou"
+version = "1.0.0"
+kind = "mod"
+authors = ["OpenSGolf"]
+license = "CC-BY-SA-4.0"
+api = 4
+world = "bayou"
+description = "A new world: Louisiana, with mossy cypress trees, dark still water, a white manor clubhouse, boardwalks and a few lazy alligators. Turn the globe on the world map to find it."

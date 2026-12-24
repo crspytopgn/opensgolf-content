@@ -1,0 +1,17 @@
+[[property]]
+id = "bayou"
+index = 26
+name = "Louisiana"
+course = "Cypress Bayou"
+bonus = "Free Treehouse"
+map_x = 205
+map_y = 118
+theme = "parkland"
+coast = "inland"
+relief = "gentle"
+rain = 40
+snow = 0
+ponds = 3
+wetlands = 3
+foggy = true
+landmarks = ["pagoda"]

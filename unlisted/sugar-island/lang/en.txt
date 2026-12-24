@@ -1,0 +1,117 @@
+# Names this world gives the pieces it draws in its own way
+STR_LANDMARK_LONG_SUNDIAL               :colossal iced doughnut
+STR_LANDMARK_SUNDIAL                    :giant doughnut
+STR_LANDMARK_LONG_BARN                  :twinkling candy cane gate
+STR_LANDMARK_BARN                       :candy cane gate
+STR_LANDMARK_LONG_CANNON                :overflowing sweet barrow
+STR_LANDMARK_CANNON                     :sweet barrow
+STR_LANDMARK_LONG_STONEHENGE            :ancient ring of biscuit stones
+STR_LANDMARK_STONEHENGE                 :biscuit stones
+STR_LANDMARK_LONG_WATER_MILL            :peppermint windmill
+STR_LANDMARK_WATER_MILL                 :peppermint mill
+STR_LANDMARK_LONG_ROCK_FACE             :enormous gumball machine
+STR_LANDMARK_ROCK_FACE                  :gumball machine
+STR_LANDMARK_LONG_STATUE                :cheerful gingerbread golfer
+STR_LANDMARK_STATUE                     :gingerbread golfer
+STR_LANDMARK_LONG_LIGHTHOUSE            :stripy seaside rock lighthouse
+STR_LANDMARK_LIGHTHOUSE                 :rock lighthouse
+STR_LANDMARK_LONG_BUDDHA                :smiling chocolate rabbit
+STR_LANDMARK_BUDDHA                     :chocolate rabbit
+STR_LANDMARK_LONG_WINDMILL              :peppermint windmill
+STR_LANDMARK_WINDMILL                   :peppermint mill
+STR_LANDMARK_LONG_HISTORIC_STATUE       :giant slice of birthday cake
+STR_LANDMARK_HISTORIC_STATUE            :slice of birthday cake
+STR_LANDMARK_LONG_EASTER_ISLAND         :beautifully iced sugar egg
+STR_LANDMARK_EASTER_ISLAND              :sugar egg
+STR_LANDMARK_LONG_PAGODA                :towering ice cream sundae
+STR_LANDMARK_PAGODA                     :ice cream sundae
+STR_LANDMARK_LONG_HATTERAS              :tall seaside rock lighthouse
+STR_LANDMARK_HATTERAS                   :tall rock lighthouse
+STR_LANDMARK_LONG_ORIENTAL_HOUSE        :delicate macaron tower
+STR_LANDMARK_ORIENTAL_HOUSE             :macaron tower
+STR_LANDMARK_LONG_TARPIT                :sticky strawberry jam pit
+STR_LANDMARK_TARPIT                     :jam pit
+STR_LANDMARK_WATER_TOWER                :milkshake tower
+STR_LANDMARK_RADIO_ANTENNA              :candy cane mast
+STR_TILE_MAPLE_TREE                     :Lollipop tree
+STR_TILE_TREE                           :Lollipop tree
+STR_TERRAIN_TREE                        :lollipop tree
+STR_THOUGHT_TERRAIN_TREE                :lollipop tree
+STR_THOUGHT_TERRAIN_TREE_GROUP          :lollipop trees
+STR_THEME_TERRAIN_MAPLE_TREE            :lollipop tree
+STR_THEME_TERRAIN_MAPLE_TREE_PLURAL     :lollipop trees
+STR_TILE_PINE_TREE                      :Iced fir
+STR_TILE_PINE                           :Iced fir
+STR_TERRAIN_PINE_TREE                   :iced fir
+STR_THOUGHT_TERRAIN_PINE                :iced fir
+STR_THOUGHT_TERRAIN_PINE_GROUP          :iced firs
+STR_THEME_TERRAIN_PINE                  :iced fir
+STR_THEME_TERRAIN_PINE_PLURAL           :iced firs
+STR_TILE_PALM_TREE                      :Candy cane
+STR_TERRAIN_PALM_TREE                   :candy cane
+STR_THOUGHT_TERRAIN_PALM                :candy cane
+STR_THOUGHT_TERRAIN_PALM_GROUP          :candy canes
+STR_TILE_ELM_TREE                       :Candyfloss tree
+STR_TERRAIN_ELM_TREE                    :candyfloss tree
+STR_THOUGHT_TERRAIN_ELM                 :candyfloss tree
+STR_THOUGHT_TERRAIN_ELM_GROUP           :candyfloss trees
+STR_TILE_BRUSH                          :Gumdrops
+STR_TERRAIN_BRUSH                       :gumdrops
+STR_THOUGHT_TERRAIN_BRUSH               :gumdrops
+STR_THOUGHT_TERRAIN_BRUSH_GROUP         :gumdrops
+STR_THEME_TERRAIN_BRUSH                 :gumdrops
+STR_THEME_TERRAIN_BRUSH_PLURAL          :gumdrops
+STR_TILE_ROCKS                          :Boiled sweets
+STR_TERRAIN_ROCKS                       :boiled sweets
+STR_THOUGHT_TERRAIN_ROCKS               :boiled sweets
+STR_THOUGHT_TERRAIN_ROCKS_GROUP         :boiled sweets
+STR_TILE_WATER                          :Chocolate
+STR_TERRAIN_WATER                       :chocolate
+STR_THOUGHT_TERRAIN_WATER               :chocolate
+STR_THOUGHT_TERRAIN_WATER_GROUP         :chocolate
+STR_TERRAIN_WETLANDS                    :marshmallow marsh
+STR_TERRAIN_MARSH                       :marshmallow marsh
+STR_THOUGHT_TERRAIN_WETLANDS            :marshmallow marsh
+STR_THOUGHT_TERRAIN_WETLANDS_GROUP      :marshmallow marsh
+STR_THOUGHT_TERRAIN_MARSH               :marshmallow marsh
+STR_THOUGHT_TERRAIN_MARSH_GROUP         :marshmallow marsh
+STR_TILE_STREAM                         :Chocolate stream
+STR_TERRAIN_RAVINE                      :chocolate stream
+STR_THOUGHT_TERRAIN_RAVINE              :chocolate stream
+STR_THOUGHT_TERRAIN_RAVINE_GROUP        :chocolate stream
+STR_THEME_TERRAIN_STREAM                :chocolate stream
+STR_THEME_TERRAIN_STREAM_PLURAL         :chocolate stream
+STR_THEME_TERRAIN_WETLANDS              :marshmallow marsh
+STR_THEME_TERRAIN_WETLANDS_PLURAL       :marshmallow marsh
+STR_TILE_SAND_TRAP                      :Sugar trap
+STR_TERRAIN_SAND_TRAP                   :sugar trap
+STR_THOUGHT_TERRAIN_SAND_TRAP           :sugar trap
+STR_THOUGHT_TERRAIN_SAND_TRAP_GROUP     :sugar
+STR_BUILDING_SNACK_BAR                  :Cupcake Kiosk
+STR_BUILDING_CART_GARAGE                :Sweet Cart Garage
+STR_BUILDING_RESORT_HOTEL               :Wedding Cake Hotel
+STR_BUILDING_PRO_SHOP                   :Gingerbread Pro Shop
+STR_BUILDING_SWIM_CLUB                  :Lemonade Pool
+STR_BUILDING_WILLOW_TREE                :Sugar Lace Willow
+STR_BUILDING_FLOWER_BED                 :Sugar Flower Bed
+STR_DESIGN_BENCH_PARK                   :Seaside rock bench
+STR_DESIGN_BENCH_BOX                    :Wafer bench
+STR_DESIGN_BENCH_RED                    :Gumdrop bench
+STR_DESIGN_BENCH_ROUND                  :Candy cane bench
+STR_DESIGN_BENCH_BACKLESS               :Stick of rock bench
+STR_DESIGN_BENCH_LOVERS                 :Sweetheart bench
+STR_DESIGN_TREE_WILLOW                  :Sugar lace willow
+STR_DESIGN_TREE_PLUM                    :Sugarplum tree
+STR_DESIGN_TREE_DOGWOOD                 :Popcorn tree
+STR_DESIGN_TREE_ELM                     :Candyfloss tree
+STR_DESIGN_TREE_MAPLE                   :Toffee apple tree
+STR_DESIGN_TREE_CYPRESS                 :Soft serve tree
+STR_DESIGN_TREE_ORNAMENTAL              :Cupcake tree
+STR_DESIGN_TREE_PEACH                   :Jelly bean tree
+STR_DESIGN_FLOWERS_YELLOW               :Lemon drop flowers
+STR_DESIGN_FLOWERS_ORANGE               :Orange fizz flowers
+STR_DESIGN_FLOWERS_PURPLE               :Violet drop flowers
+STR_DESIGN_FLOWERS_WHITE                :Sugar mint flowers
+STR_DESIGN_FLOWERS_RED                  :Cherry drop flowers
+STR_ANIMAL_CRANE                        :Candyfloss lamb
+STR_ANIMAL_ELK                          :Jelly bear

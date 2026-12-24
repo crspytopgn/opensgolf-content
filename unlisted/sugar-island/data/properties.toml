@@ -1,0 +1,15 @@
+[[property]]
+id = "sugar-island"
+index = 27
+name = "Sugar Island"
+course = "Lollipop Park"
+bonus = "Free Gumball Machine"
+map_x = 162
+map_y = 347
+theme = "parkland"
+coast = "coast"
+relief = "rolling"
+rain = 20
+snow = 0
+ponds = 3
+landmarks = ["rock-face", "barn"]

@@ -1,0 +1,10 @@
+[pack]
+id = "sugar-island"
+name = "Candy land"
+version = "1.0.0"
+kind = "mod"
+authors = ["OpenSGolf"]
+license = "CC-BY-SA-4.0"
+api = 4
+world = "sugar-island"
+description = "A new world made of sweets: Sugar Island, with frosting fairways, chocolate rivers, lollipop trees, a gingerbread clubhouse and a wedding-cake hotel. Turn the globe on the world map to find it."

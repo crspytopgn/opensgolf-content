@@ -1,0 +1,57 @@
+# Names this world gives the pieces it draws in its own way
+STR_LANDMARK_LONG_SUNDIAL               :kangaroo crossing sign
+STR_LANDMARK_LONG_BARN                  :group of termite mounds
+STR_LANDMARK_LONG_STONEHENGE            :natural sandstone arch
+STR_LANDMARK_LONG_WATER_MILL            :creaking wind pump
+STR_LANDMARK_LONG_ROCK_FACE             :pile of balancing boulders
+STR_LANDMARK_LONG_STATUE                :bronze swagman statue
+STR_LANDMARK_LONG_PAGODA                :great red rock
+STR_LANDMARK_SUNDIAL                    :kangaroo sign
+STR_LANDMARK_BARN                       :termite mounds
+STR_LANDMARK_STONEHENGE                 :sandstone arch
+STR_LANDMARK_WATER_MILL                 :wind pump
+STR_LANDMARK_ROCK_FACE                  :balancing boulders
+STR_LANDMARK_STATUE                     :swagman statue
+STR_LANDMARK_PAGODA                     :red rock
+STR_ANIMAL_CRANE                        :Kangaroo
+STR_ANIMAL_ELK                          :Emu
+STR_TILE_MAPLE_TREE                     :Gum tree
+STR_TILE_TREE                           :Gum tree
+STR_TILE_PINE_TREE                      :Desert oak
+STR_TILE_PALM_TREE                      :Grass tree
+STR_TILE_ELM_TREE                       :Boab tree
+STR_TILE_BRUSH                          :Spinifex
+STR_PAINT_PINE_TREE                     :Desert oak
+STR_PAINT_PALM_TREE                     :Grass tree
+STR_TERRAIN_TREE                        :gum tree
+STR_TERRAIN_PINE_TREE                   :desert oak
+STR_TERRAIN_PALM_TREE                   :grass tree
+STR_TERRAIN_ELM_TREE                    :boab tree
+STR_TERRAIN_BRUSH                       :spinifex
+STR_THEME_TERRAIN_MAPLE_TREE            :gum tree
+STR_THEME_TERRAIN_MAPLE_TREE_PLURAL     :gum trees
+STR_THEME_TERRAIN_BRUSH                 :spinifex
+STR_THEME_TERRAIN_BRUSH_PLURAL          :spinifex
+STR_THOUGHT_TERRAIN_BRUSH               :spinifex
+STR_THOUGHT_TERRAIN_BRUSH_GROUP         :spinifex
+STR_THOUGHT_TERRAIN_TREE                :gum tree
+STR_THOUGHT_TERRAIN_TREE_GROUP          :gum trees
+STR_THOUGHT_TERRAIN_PINE                :desert oak
+STR_THOUGHT_TERRAIN_PINE_GROUP          :desert oaks
+STR_THOUGHT_TERRAIN_PALM                :grass tree
+STR_THOUGHT_TERRAIN_PALM_GROUP          :grass trees
+STR_THOUGHT_TERRAIN_ELM                 :boab
+STR_THOUGHT_TERRAIN_ELM_GROUP           :boabs
+STR_BUILDING_RESORT_HOTEL               :Outback Pub
+STR_BUILDING_CART_GARAGE                :Woolshed
+STR_BUILDING_WILLOW_TREE                :River Gum
+STR_DESIGN_TREE_WILLOW                  :River gum
+STR_DESIGN_TREE_PLUM                    :Jacaranda
+STR_DESIGN_TREE_DOGWOOD                 :Flowering gum
+STR_DESIGN_TREE_ELM                     :Boab
+STR_DESIGN_TREE_MAPLE                   :Flame tree
+STR_DESIGN_TREE_CYPRESS                 :Cypress pine
+STR_DESIGN_TREE_ORNAMENTAL              :Banksia
+STR_DESIGN_TREE_PEACH                   :Golden wattle
+STR_LANDMARK_LONG_CANNON                :rusty old ute
+STR_LANDMARK_CANNON                     :old ute

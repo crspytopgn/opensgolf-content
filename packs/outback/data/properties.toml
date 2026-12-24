@@ -1,0 +1,14 @@
+[[property]]
+id = "outback"
+index = 20
+name = "Alice Springs"
+course = "Red Centre Golf Club"
+bonus = "Free Red Rock"
+map_x = 309
+map_y = 406
+theme = "parkland"
+coast = "inland"
+relief = "gentle"
+rain = 10
+snow = 0
+landmarks = ["pagoda", "sundial"]

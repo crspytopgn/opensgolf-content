@@ -1,0 +1,10 @@
+[pack]
+id = "outback"
+name = "Australian outback"
+version = "1.0.0"
+kind = "mod"
+authors = ["OpenSGolf"]
+license = "CC-BY-SA-4.0"
+api = 4
+world = "outback"
+description = "A new world: Alice Springs, with red sand, gum trees, tin roofs, kangaroos and emus. Turn the globe on the world map to find it."

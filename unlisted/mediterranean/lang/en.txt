@@ -44,3 +44,33 @@ STR_DESIGN_FLOWERS_RED                  :Red geraniums
 STR_DESIGN_BED_PLAIN                    :vine rows
 STR_DESIGN_BED_CURVED                   :long rows
 STR_DESIGN_BED_WALLED                   :white-walled bed
+STR_LANDMARK_LONG_CANNON                :bronze harbour gun
+STR_LANDMARK_CANNON                     :harbour gun
+STR_LANDMARK_LONG_STONEHENGE            :ruined amphitheatre
+STR_LANDMARK_STONEHENGE                 :amphitheatre
+STR_LANDMARK_LONG_WATER_MILL            :turning water mill
+STR_LANDMARK_WATER_MILL                 :water mill
+STR_LANDMARK_LONG_STATUE                :marble statue of a golfer
+STR_LANDMARK_STATUE                     :marble golfer
+STR_LANDMARK_LONG_LIGHTHOUSE            :white harbour lighthouse
+STR_LANDMARK_LIGHTHOUSE                 :harbour light
+STR_LANDMARK_LONG_BUDDHA                :giant painted jar
+STR_LANDMARK_BUDDHA                     :giant jar
+STR_LANDMARK_LONG_HISTORIC_STATUE       :old bronze horse
+STR_LANDMARK_HISTORIC_STATUE            :bronze horse
+STR_LANDMARK_LONG_EASTER_ISLAND         :colossal marble head
+STR_LANDMARK_EASTER_ISLAND              :marble head
+STR_LANDMARK_LONG_HATTERAS              :tall blue and white lighthouse
+STR_LANDMARK_HATTERAS                   :tall lighthouse
+STR_LANDMARK_LONG_ORIENTAL_HOUSE        :monastery on a pillar of rock
+STR_LANDMARK_ORIENTAL_HOUSE             :cliff monastery
+STR_LANDMARK_LONG_TARPIT                :clear blue sea pool
+STR_LANDMARK_TARPIT                     :sea pool
+STR_LANDMARK_WATER_TOWER                :old water tower
+STR_LANDMARK_RADIO_ANTENNA              :bell tower
+STR_LANDMARK_OIL_PUMP                   :olive press
+STR_ANIMAL_ELK                          :goat
+STR_ANIMAL_CRANE                        :flamingo
+STR_DEMOLISH_WATER_TOWER                :old water tower
+STR_DEMOLISH_RADIO_MAST                 :bell tower
+STR_DEMOLISH_OIL_PUMP                   :olive press

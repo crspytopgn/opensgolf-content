@@ -15,5 +15,9 @@ New faces for OpenSGolf's golfers, made by **NolanOnTheRiver**
 | `M_zParkGuest3.pcx` | `M_ParkGuest_Strip3.pcx` | content | bored | exhausted |
 
 The pictures are unchanged. They are only renamed, so that they come last in the picker and golfers in saved games keep
-their own faces. The author's fourth strip (furious, queasy, nauseous) is left out: a golfer's face has a happy, a
-neutral and an upset picture, and that strip has no happy one.
+their own faces.
+
+## Twelve expressions
+
+From OpenSGolf 0.9.28, golfers wearing the first face use all four of the author's strips: ecstatic, neutral, rage; excited, unimpressed, grumpy; content, bored, exhausted;
+furious, queasy, nauseous. The extra strips are in `gfx/Heads/Expressions/`. Older versions ignore them.

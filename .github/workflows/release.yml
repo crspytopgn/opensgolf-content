@@ -1,0 +1,32 @@
+name: release the expansion
+
+# On a push to the `expansion` branch: joins the pieces in parts/ (GitHub takes no file over 100 MB in a repository), checks
+# every download against index.json, and puts them on the release that index.json's addresses name.
+on:
+  push:
+    branches: [expansion]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join and check
+        run: |
+          mkdir files
+          cp web/*.zip files/
+          for first in parts/*.zip.00; do cat "${first%00}"[0-9][0-9] > "files/$(basename "${first%.00}")"; done
+          jq -r '.packs[] | "\(.sha256)  files/\(.url | split("/") | last)"' index.json | sha256sum -c -
+          jq -r '.packs[].url | split("/")[-2]' index.json | sort -u > tag
+          [ "$(wc -l < tag)" = 1 ]
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(cat tag)
+          gh release view "$tag" -R "$GITHUB_REPOSITORY" > /dev/null 2>&1 ||
+            gh release create "$tag" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Far-Flung Fairways 1.0" --notes-file README.md
+          gh release upload "$tag" -R "$GITHUB_REPOSITORY" --clobber files/*.zip

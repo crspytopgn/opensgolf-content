@@ -1,0 +1,33 @@
+{
+ "format": 1,
+ "packs": [
+  {
+   "id": "far-flung-fairways",
+   "name": "Far-Flung Fairways",
+   "version": "1.0.0",
+   "kind": "mod",
+   "licence": "CC-BY-SA-4.0",
+   "authors": [
+    "OpenSGolf"
+   ],
+   "description": "The free expansion: 10 new worlds on the other side of the globe.",
+   "url": "far-flung-fairways.zip",
+   "sha256": "f08ab5a488db8608e60fee84b5fb34b9a19eafec18f3f47d089376ffebe1a198",
+   "size": 86567391
+  },
+  {
+   "id": "way-off-course",
+   "name": "Way Off Course",
+   "version": "1.0.0",
+   "kind": "mod",
+   "licence": "CC-BY-SA-4.0",
+   "authors": [
+    "OpenSGolf"
+   ],
+   "description": "Just for fun, beside Far-Flung Fairways: a haunted valley, an island of dinosaurs, one of sweets, and the Moon.",
+   "url": "way-off-course.zip",
+   "sha256": "c0d8057292ec0b4e76eb85e4a6004d718b58831951f946352e94491d915c6c6a",
+   "size": 34341877
+  }
+ ]
+}

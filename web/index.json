@@ -4,7 +4,7 @@
   {
    "id": "far-flung-fairways",
    "name": "Far-Flung Fairways",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "kind": "mod",
    "licence": "CC-BY-SA-4.0",
    "authors": [
@@ -12,8 +12,8 @@
    ],
    "description": "The free expansion: 10 new worlds on the other side of the globe.",
    "url": "far-flung-fairways.zip",
-   "sha256": "f08ab5a488db8608e60fee84b5fb34b9a19eafec18f3f47d089376ffebe1a198",
-   "size": 86567391
+   "sha256": "a30757fbf586a93e95b01fe2bd259c192a4f9449ad54006f1a5cca12102e4120",
+   "size": 87264968
   },
   {
    "id": "way-off-course",

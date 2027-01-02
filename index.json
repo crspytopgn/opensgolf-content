@@ -4,16 +4,16 @@
   {
    "id": "far-flung-fairways",
    "name": "Far-Flung Fairways",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "kind": "mod",
    "licence": "CC-BY-SA-4.0",
    "authors": [
     "OpenSGolf"
    ],
    "description": "The free expansion: 10 new worlds on the other side of the globe.",
-   "url": "https://github.com/crspytopgn/opensgolf-content/releases/download/far-flung-fairways-1.0.0/far-flung-fairways.zip",
-   "sha256": "f08ab5a488db8608e60fee84b5fb34b9a19eafec18f3f47d089376ffebe1a198",
-   "size": 86567391
+   "url": "https://github.com/crspytopgn/opensgolf-content/releases/download/far-flung-fairways-1.0.1/far-flung-fairways.zip",
+   "sha256": "a30757fbf586a93e95b01fe2bd259c192a4f9449ad54006f1a5cca12102e4120",
+   "size": 87264968
   },
   {
    "id": "way-off-course",
@@ -25,23 +25,23 @@
     "OpenSGolf"
    ],
    "description": "Just for fun, beside Far-Flung Fairways: a haunted valley, an island of dinosaurs, one of sweets, and the Moon.",
-   "url": "https://github.com/crspytopgn/opensgolf-content/releases/download/far-flung-fairways-1.0.0/way-off-course.zip",
+   "url": "https://github.com/crspytopgn/opensgolf-content/releases/download/far-flung-fairways-1.0.1/way-off-course.zip",
    "sha256": "c0d8057292ec0b4e76eb85e4a6004d718b58831951f946352e94491d915c6c6a",
    "size": 34341877
   },
   {
    "id": "far-flung-fairways-hd",
    "name": "Far-Flung Fairways HD",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "kind": "mod",
    "licence": "CC-BY-SA-4.0",
    "authors": [
     "OpenSGolf"
    ],
    "description": "The new worlds of Far-Flung Fairways, drawn at twice the size. It changes nothing but how they look.",
-   "url": "https://github.com/crspytopgn/opensgolf-content/releases/download/far-flung-fairways-1.0.0/far-flung-fairways-hd.zip",
-   "sha256": "83ae5af53e8109595ffdad9273ccd20f52dfda5f12c2484004ac77100945a122",
-   "size": 149132914
+   "url": "https://github.com/crspytopgn/opensgolf-content/releases/download/far-flung-fairways-1.0.1/far-flung-fairways-hd.zip",
+   "sha256": "a6476985297d3a8a53c14161afe06cffcf7bc05b90fdffe60211cb89f6f10f9e",
+   "size": 153133880
   },
   {
    "id": "way-off-course-hd",
@@ -53,7 +53,7 @@
     "OpenSGolf"
    ],
    "description": "The new worlds of Way Off Course, drawn at twice the size. It changes nothing but how they look.",
-   "url": "https://github.com/crspytopgn/opensgolf-content/releases/download/far-flung-fairways-1.0.0/way-off-course-hd.zip",
+   "url": "https://github.com/crspytopgn/opensgolf-content/releases/download/far-flung-fairways-1.0.1/way-off-course-hd.zip",
    "sha256": "76a1d000858bf66e00b94435cd576165ede09d0d3fc2ab5966f82519dac204ed",
    "size": 58597764
   }
